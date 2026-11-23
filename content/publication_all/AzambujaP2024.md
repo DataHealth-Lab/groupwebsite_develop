@@ -14,8 +14,8 @@ date: "2024-09-01"
 pub_keys: [covid, post-infection]
 show_metrics: true
 oa_status: "gold"
-fwci: 5.77
-citations: 25
+fwci: 6.14
+citations: 29
 countries: 5
 is_top_10_percent: true
 is_top_1_percent: false

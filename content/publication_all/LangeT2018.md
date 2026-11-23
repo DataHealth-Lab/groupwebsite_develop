@@ -9,7 +9,7 @@ authors:
 date: "2018-05-01"
 pub_keys: [critical care]
 show_metrics: true
-oa_status: "green"
+oa_status: "closed"
 citations: 5
 countries: 4
 is_top_10_percent: false

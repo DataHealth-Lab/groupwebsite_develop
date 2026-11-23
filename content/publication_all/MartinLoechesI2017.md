@@ -14,7 +14,7 @@ date: "2017-09-01"
 pub_keys: [unknown]
 show_metrics: true
 oa_status: "diamond"
-fwci: 0.39
+fwci: 0.35
 citations: 3
 countries: 7
 is_top_10_percent: false

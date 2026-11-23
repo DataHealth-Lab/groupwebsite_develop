@@ -16,7 +16,7 @@ pub_keys: [pneumonia, air pollution]
 show_metrics: true
 oa_status: "hybrid"
 fwci: 0.31
-citations: 9
+citations: 10
 countries: 4
 is_top_10_percent: false
 is_top_1_percent: false

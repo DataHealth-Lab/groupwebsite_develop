@@ -13,8 +13,8 @@ date: "2026-01-01"
 pub_keys: [vaccine, dengue]
 show_metrics: true
 oa_status: "closed"
-fwci: 23.89
-citations: 36
+fwci: 23.1
+citations: 43
 countries: 3
 is_top_10_percent: true
 is_top_1_percent: true

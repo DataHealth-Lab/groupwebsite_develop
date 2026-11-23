@@ -11,8 +11,8 @@ date: "2015-04-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "closed"
-fwci: 4.92
-citations: 105
+fwci: 4.11
+citations: 118
 countries: 1
 is_top_10_percent: true
 is_top_1_percent: false

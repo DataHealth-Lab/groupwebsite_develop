@@ -15,8 +15,8 @@ date: "2021-02-01"
 pub_keys: [pneumonia, critical care]
 show_metrics: true
 oa_status: "closed"
-fwci: 3.19
-citations: 24
+fwci: 2.94
+citations: 25
 countries: 2
 is_top_10_percent: true
 is_top_1_percent: false

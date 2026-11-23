@@ -16,9 +16,9 @@ date: "2022-05-01"
 pub_keys: [covid, vaccine]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 2.2
-citations: 18
+fwci: 2.45
+citations: 23
 countries: 2
-is_top_10_percent: false
+is_top_10_percent: true
 is_top_1_percent: false
 ---

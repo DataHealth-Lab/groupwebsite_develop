@@ -14,8 +14,8 @@ date: "2012-03-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "closed"
-fwci: 0
-citations: 1
+fwci: 2.01
+citations: 3
 is_top_10_percent: false
 is_top_1_percent: false
 ---

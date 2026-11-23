@@ -10,8 +10,8 @@ date: "2018-05-01"
 pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "closed"
-fwci: 0.14
-citations: 11
+fwci: 0.23
+citations: 14
 countries: 2
 is_top_10_percent: false
 is_top_1_percent: false

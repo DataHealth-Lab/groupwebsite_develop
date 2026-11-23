@@ -15,7 +15,7 @@ date: "2024-08-27"
 pub_keys: [vaccine]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 0.71
+fwci: 0.54
 citations: 3
 countries: 3
 is_top_10_percent: false

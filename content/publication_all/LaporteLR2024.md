@@ -13,8 +13,8 @@ date: "2024-02-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "diamond"
-fwci: 0.12
-citations: 2
+fwci: 0.23
+citations: 4
 countries: 2
 is_top_10_percent: false
 is_top_1_percent: false
