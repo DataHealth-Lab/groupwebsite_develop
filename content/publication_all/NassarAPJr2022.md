@@ -13,9 +13,7 @@ date: "2022-10-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "bronze"
-fwci: 1.06
-citations: 10
+fwci: 0.84
+citations: 9
 countries: 2
-is_top_10_percent: false
-is_top_1_percent: false
 ---

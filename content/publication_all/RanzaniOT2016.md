@@ -10,9 +10,7 @@ date: "2016-12-01"
 pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "closed"
-fwci: 0.59
-citations: 4
+fwci: 0.37
+citations: 3
 countries: 2
-is_top_10_percent: false
-is_top_1_percent: false
 ---

@@ -6,15 +6,13 @@ authors:
 - Zampieri FG
 - otavioranzani
 - Morato PF
-- Campos PPZdA
+- Campos P
 - Caruso P
 date: "2013-04-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "gold"
 fwci: 0.17
-citations: 3
+citations: 4
 countries: 1
-is_top_10_percent: false
-is_top_1_percent: false
 ---

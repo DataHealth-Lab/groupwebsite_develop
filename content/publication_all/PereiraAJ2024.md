@@ -13,9 +13,7 @@ date: "2024-12-03"
 pub_keys: [critical care, telemedicine]
 show_metrics: true
 oa_status: "green"
-fwci: 12.85
-citations: 50
+fwci: 12.55
+citations: 51
 countries: 4
-is_top_10_percent: true
-is_top_1_percent: true
 ---

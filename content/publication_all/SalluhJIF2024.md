@@ -15,9 +15,6 @@ date: "2024-01-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "hybrid"
-fwci: NA
 citations: 21
 countries: 7
-is_top_10_percent: false
-is_top_1_percent: false
 ---

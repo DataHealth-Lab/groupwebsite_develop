@@ -9,8 +9,7 @@ date: "2022-08-01"
 pub_keys: [covid]
 show_metrics: true
 oa_status: "green"
-fwci: 1.75
-citations: 16
-is_top_10_percent: false
-is_top_1_percent: false
+fwci: 1.95
+citations: 18
+countries: 2
 ---

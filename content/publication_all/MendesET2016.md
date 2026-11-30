@@ -8,7 +8,7 @@ authors:
 - Marchi AP
 - Silva MTd
 - Filho JUA
-- Alves TCTF
+- Alves T
 - Guimarães T
 - Levin AS
 - Costa SF
@@ -16,9 +16,7 @@ date: "2016-11-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "gold"
-fwci: 2.84
+fwci: 2.75
 citations: 46
 countries: 1
-is_top_10_percent: true
-is_top_1_percent: false
 ---

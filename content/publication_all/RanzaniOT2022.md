@@ -6,7 +6,7 @@ authors:
 - otavioranzani
 - Bhogadi S
 - Milà C
-- Kulkarni BK
+- Kulkarni B
 - Balakrishnan K
 - Sambandam S
 - García‐Aymerich J
@@ -17,9 +17,7 @@ date: "2022-07-01"
 pub_keys: [air pollution, environment]
 show_metrics: true
 oa_status: "gold"
-fwci: 0.96
+fwci: 0.94
 citations: 15
 countries: 4
-is_top_10_percent: false
-is_top_1_percent: false
 ---

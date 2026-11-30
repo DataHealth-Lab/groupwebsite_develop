@@ -4,20 +4,18 @@ publication: "**PLoS One**. 21(4):e0344186. <a href='https://doi.org/10.1371/jou
 doi_value: "10.1371/journal.pone.0344186"
 authors:
 - Costa PRdF
-- Ribeiro-Silva RdC
+- Ribeiro‐Silva RdC
 - Santos RdO
 - " ..."
 - otavioranzani
 - "..."
-- Paixao ES
+- Paixão ES
 - Barreto ML
 date: "2026-01-01"
 pub_keys: [temperature]
 show_metrics: true
 oa_status: "gold"
-fwci: 1.25
-citations: 2
+fwci: 1.81
+citations: 3
 countries: 3
-is_top_10_percent: false
-is_top_1_percent: false
 ---

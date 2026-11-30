@@ -7,15 +7,13 @@ authors:
 - Alari A
 - Olmos S
 - "..."
-- Vivanco R
+- Vivanco‐Hidalgo RM
 - Tonne CC
 date: "2023-05-24"
 pub_keys: [covid, air pollution]
 show_metrics: true
 oa_status: "gold"
-fwci: 3.99
-citations: 43
+fwci: 3.98
+citations: 44
 countries: 1
-is_top_10_percent: true
-is_top_1_percent: false
 ---

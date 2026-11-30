@@ -17,9 +17,7 @@ date: "2013-09-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "closed"
-fwci: 3.8
+fwci: 3.7
 citations: 75
 countries: 4
-is_top_10_percent: true
-is_top_1_percent: false
 ---

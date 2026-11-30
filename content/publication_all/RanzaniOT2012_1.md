@@ -4,7 +4,7 @@ publication: "**J Crit Care**. 27(5):525.e9-15. <a href='https://doi.org/10.1016
 doi_value: "10.1016/j.jcrc.2011.10.013"
 authors:
 - otavioranzani
-- Prada‐Sarmiento LF
+- Prada LF
 - Zampieri FG
 - "..."
 - Azevedo LCP
@@ -13,9 +13,7 @@ date: "2012-10-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "closed"
-fwci: 4.09
-citations: 47
+fwci: 3.61
+citations: 45
 countries: 2
-is_top_10_percent: true
-is_top_1_percent: false
 ---

@@ -7,15 +7,13 @@ authors:
 - Ferrer M
 - otavioranzani
 - Martí JB
-- Berra L
-- Fernández LMP
+- Berra LM
+- Fernandez L
 - Torres A
 date: "2012-03-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "closed"
-fwci: 2.01
+fwci: 3.26
 citations: 3
-is_top_10_percent: false
-is_top_1_percent: false
 ---

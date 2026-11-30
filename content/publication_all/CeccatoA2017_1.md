@@ -7,7 +7,7 @@ authors:
 - Cillóniz C
 - otavioranzani
 - Menéndez R
-- Agustı́ C
+- Agustí C
 - Gabarrús A
 - Ferrer M
 - Sibila O
@@ -17,9 +17,7 @@ date: "2017-01-01"
 pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "gold"
-fwci: 1.12
-citations: 33
+fwci: 1.09
+citations: 34
 countries: 4
-is_top_10_percent: false
-is_top_1_percent: false
 ---

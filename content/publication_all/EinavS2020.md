@@ -9,9 +9,6 @@ date: "2020-08-01"
 pub_keys: [unknown]
 show_metrics: true
 oa_status: "bronze"
-fwci: NA
 citations: 11
 countries: 3
-is_top_10_percent: false
-is_top_1_percent: false
 ---

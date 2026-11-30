@@ -5,7 +5,7 @@ doi_value: "10.1002/jmv.29862"
 authors:
 - Karachaliou M
 - otavioranzani
-- Espinosa AB
+- Espinosa A
 - "..."
 - Moncunill G
 - Kogevinas M
@@ -13,9 +13,7 @@ date: "2024-09-01"
 pub_keys: [covid, post-infection]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 1.69
+fwci: 1.57
 citations: 8
 countries: 1
-is_top_10_percent: false
-is_top_1_percent: false
 ---

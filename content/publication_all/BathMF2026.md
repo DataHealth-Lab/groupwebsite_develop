@@ -1,0 +1,19 @@
+---
+title: "Defining the bellwether procedures and processes for global trauma care: an international Delphi study"
+publication: "**BMJ Glob Health**. 11(2). <a href='https://doi.org/10.1136/bmjgh-2025-020909' target='_blank' rel='noopener noreferrer'>10.1136/bmjgh-2025-020909</a>"
+doi_value: "10.1136/bmjgh-2025-020909"
+authors:
+- Bath M
+- Amoako JKA
+- Edmiston T
+- "..."
+- Weiser TG
+- Bashford T
+date: "2026-02-20"
+pub_keys: [unknown]
+show_metrics: true
+oa_status: "gold"
+fwci: 13.16
+citations: 4
+countries: 7
+---

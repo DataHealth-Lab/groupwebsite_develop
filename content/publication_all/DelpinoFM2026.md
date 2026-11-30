@@ -9,14 +9,12 @@ authors:
 - " ..."
 - otavioranzani
 - Bozza FA
-- Bastos LSL
+- Bastos LdSL
 date: "2026-09-01"
 pub_keys: [dengue]
 show_metrics: true
 oa_status: "gold"
-fwci: 1.61
+fwci: 1.56
 citations: 2
 countries: 5
-is_top_10_percent: false
-is_top_1_percent: false
 ---

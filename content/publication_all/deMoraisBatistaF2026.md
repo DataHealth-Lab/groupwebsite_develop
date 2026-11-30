@@ -4,8 +4,8 @@ publication: "**Lancet Reg Health Am**. 54:101327. <a href='https://doi.org/10.1
 doi_value: "10.1016/j.lana.2025.101327"
 authors:
 - Batista FdM
-- Carcamo PM
-- Nelson E
+- Cárcamo PM
+- Nelson ES
 - " ..."
 - otavioranzani
 - "..."
@@ -15,9 +15,7 @@ date: "2026-02-01"
 pub_keys: [dengue]
 show_metrics: true
 oa_status: "gold"
-fwci: 8.82
+fwci: 8.29
 citations: 16
 countries: 4
-is_top_10_percent: true
-is_top_1_percent: false
 ---

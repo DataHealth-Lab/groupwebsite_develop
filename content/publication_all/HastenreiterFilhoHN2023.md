@@ -5,7 +5,7 @@ doi_value: "10.3389/fpubh.2023.1126461"
 authors:
 - Filho HNH
 - Peres IT
-- Maddalena L
+- Maddalena LG
 - Baião F
 - otavioranzani
 - Hamacher S
@@ -18,6 +18,4 @@ oa_status: "gold"
 fwci: 0.17
 citations: 4
 countries: 2
-is_top_10_percent: false
-is_top_1_percent: false
 ---

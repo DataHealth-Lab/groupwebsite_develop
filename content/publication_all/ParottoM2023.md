@@ -14,9 +14,7 @@ date: "2023-08-01"
 pub_keys: [covid]
 show_metrics: true
 oa_status: "bronze"
-fwci: 11.89
-citations: 341
+fwci: 11.95
+citations: 346
 countries: 6
-is_top_10_percent: true
-is_top_1_percent: true
 ---

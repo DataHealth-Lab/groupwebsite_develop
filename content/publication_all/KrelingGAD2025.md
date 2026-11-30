@@ -10,9 +10,7 @@ date: "2025-12-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "closed"
-fwci: 0.45
+fwci: 0.41
 citations: 1
 countries: 2
-is_top_10_percent: false
-is_top_1_percent: false
 ---

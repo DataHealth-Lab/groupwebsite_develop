@@ -15,9 +15,7 @@ date: "2022-12-01"
 pub_keys: [covid, vaccine]
 show_metrics: true
 oa_status: "gold"
-fwci: 2.56
+fwci: 2.47
 citations: 24
 countries: 3
-is_top_10_percent: true
-is_top_1_percent: false
 ---

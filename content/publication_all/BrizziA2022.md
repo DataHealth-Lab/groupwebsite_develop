@@ -15,9 +15,7 @@ date: "2022-07-01"
 pub_keys: [covid]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 8.8
-citations: 85
+fwci: 8.51
+citations: 84
 countries: 6
-is_top_10_percent: true
-is_top_1_percent: true
 ---

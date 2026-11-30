@@ -4,9 +4,9 @@ publication: "**Environ Health Perspect**. 132(11):117701. <a href='https://doi.
 doi_value: "10.1289/ehp15377"
 authors:
 - Saucy A
-- Espinosa AB
+- Espinosa A
 - Iraola‐Guzmán S
-- Castaño-Vinyals G
+- Castaño‐Vinyals G
 - Harding BN
 - Karachaliou M
 - otavioranzani
@@ -17,9 +17,7 @@ date: "2024-11-01"
 pub_keys: [covid, post-infection, environment]
 show_metrics: true
 oa_status: "gold"
-fwci: 0.42
+fwci: 0.39
 citations: 2
 countries: 3
-is_top_10_percent: false
-is_top_1_percent: false
 ---

@@ -3,7 +3,7 @@ title: "Outcomes of Pneumonia in ICUs in Low- and Middle-Income Countries - A Sy
 publication: "**NEJM Evid**. 5(6):EVIDoa2500244. <a href='https://doi.org/10.1056/evidoa2500244' target='_blank' rel='noopener noreferrer'>10.1056/evidoa2500244</a>"
 doi_value: "10.1056/evidoa2500244"
 authors:
-- Pitrowsky M
+- Pitrowsky MT
 - Pacheco MB
 - otavioranzani
 - "..."
@@ -12,10 +12,8 @@ authors:
 date: "2026-06-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
-oa_status: "closed"
-fwci: 3.25
-citations: 4
+oa_status: "green"
+fwci: 3.93
+citations: 5
 countries: 4
-is_top_10_percent: false
-is_top_1_percent: false
 ---

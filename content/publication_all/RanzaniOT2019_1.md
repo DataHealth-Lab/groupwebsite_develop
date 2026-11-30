@@ -10,9 +10,6 @@ date: "2019-09-05"
 pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "diamond"
-fwci: NA
-citations: 6
+citations: 7
 countries: 3
-is_top_10_percent: false
-is_top_1_percent: false
 ---

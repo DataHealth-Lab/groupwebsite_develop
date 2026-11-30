@@ -11,8 +11,6 @@ pub_keys: [tuberculosis]
 show_metrics: true
 oa_status: "closed"
 fwci: 0.46
-citations: 58
+citations: 57
 countries: 1
-is_top_10_percent: false
-is_top_1_percent: false
 ---

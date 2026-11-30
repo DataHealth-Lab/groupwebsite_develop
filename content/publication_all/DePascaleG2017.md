@@ -3,7 +3,7 @@ title: "Intensive care unit patients with lower respiratory tract nosocomial inf
 publication: "**ERJ Open Res**. 3(4). <a href='https://doi.org/10.1183/23120541.00092-2017' target='_blank' rel='noopener noreferrer'>10.1183/23120541.00092-2017</a>"
 doi_value: "10.1183/23120541.00092-2017"
 authors:
-- Pascale GD
+- PASCALE GD
 - otavioranzani
 - Nseir S
 - "..."
@@ -13,9 +13,7 @@ date: "2017-10-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "gold"
-fwci: 2.25
-citations: 30
+fwci: 2.26
+citations: 31
 countries: 14
-is_top_10_percent: false
-is_top_1_percent: false
 ---

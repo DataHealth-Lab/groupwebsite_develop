@@ -4,15 +4,13 @@ publication: "**Curr Opin Crit Care**. 24(5):339-346. <a href='https://doi.org/1
 doi_value: "10.1097/mcc.0000000000000525"
 authors:
 - otavioranzani
-- Pascale GD
+- PASCALE GD
 - Park M
 date: "2018-10-01"
 pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "closed"
-fwci: 0.26
+fwci: 0.27
 citations: 19
 countries: 3
-is_top_10_percent: false
-is_top_1_percent: false
 ---

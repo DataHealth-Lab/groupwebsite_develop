@@ -14,9 +14,7 @@ date: "2023-05-01"
 pub_keys: [covid]
 show_metrics: true
 oa_status: "gold"
-fwci: 1.2
-citations: 8
+fwci: 1.35
+citations: 9
 countries: 2
-is_top_10_percent: false
-is_top_1_percent: false
 ---

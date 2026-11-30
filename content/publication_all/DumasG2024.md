@@ -5,7 +5,7 @@ doi_value: "10.1007/s00134-023-07266-7"
 authors:
 - Dumas G
 - Arabi YM
-- Bartz R
+- Bartz RR
 - otavioranzani
 - Scheibe F
 - Darmon M
@@ -14,9 +14,7 @@ date: "2024-01-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "closed"
-fwci: 0.99
+fwci: 0.98
 citations: 31
 countries: 6
-is_top_10_percent: false
-is_top_1_percent: false
 ---

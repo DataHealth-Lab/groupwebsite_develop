@@ -5,15 +5,13 @@ doi_value: "10.5935/0103-507x.20210029"
 authors:
 - Ramos JGR
 - otavioranzani
-- DIAS RD
+- Dias RD
 - Forte DN
 date: "2021-04-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "diamond"
-fwci: 0.97
-citations: 6
+fwci: 0.75
+citations: 5
 countries: 2
-is_top_10_percent: false
-is_top_1_percent: false
 ---

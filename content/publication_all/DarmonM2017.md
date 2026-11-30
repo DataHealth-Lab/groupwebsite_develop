@@ -10,9 +10,6 @@ date: "2017-09-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "bronze"
-fwci: NA
 citations: 12
 countries: 3
-is_top_10_percent: false
-is_top_1_percent: false
 ---

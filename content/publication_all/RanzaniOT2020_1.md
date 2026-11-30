@@ -5,16 +5,14 @@ doi_value: "10.1001/jamanetworkopen.2019.18504"
 authors:
 - otavioranzani
 - Milà C
-- Kulkarni BK
+- Kulkarni B
 - Kinra S
 - Tonne CC
 date: "2020-01-03"
 pub_keys: [air pollution, environment]
 show_metrics: true
 oa_status: "gold"
-fwci: 2.87
+fwci: 2.84
 citations: 58
 countries: 3
-is_top_10_percent: true
-is_top_1_percent: false
 ---

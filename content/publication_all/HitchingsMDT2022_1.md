@@ -14,9 +14,7 @@ date: "2022-07-01"
 pub_keys: [covid, vaccine]
 show_metrics: true
 oa_status: "green"
-fwci: 2.67
+fwci: 2.57
 citations: 31
 countries: 3
-is_top_10_percent: true
-is_top_1_percent: false
 ---

@@ -10,9 +10,7 @@ date: "2015-09-12"
 pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "bronze"
-fwci: 5.1
-citations: 679
+fwci: 5.13
+citations: 689
 countries: 2
-is_top_10_percent: true
-is_top_1_percent: false
 ---
