@@ -18,4 +18,6 @@ oa_status: "gold"
 fwci: 3.02
 citations: 25
 countries: 3
+is_top_10_percent: true
+is_top_1_percent: false
 ---

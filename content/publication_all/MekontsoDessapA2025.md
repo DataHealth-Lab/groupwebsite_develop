@@ -18,4 +18,6 @@ oa_status: "green"
 fwci: 40.67
 citations: 99
 countries: 15
+is_top_10_percent: true
+is_top_1_percent: true
 ---

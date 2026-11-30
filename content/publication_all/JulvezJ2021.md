@@ -15,7 +15,9 @@ date: "2021-01-01"
 pub_keys: [environment]
 show_metrics: true
 oa_status: "gold"
-fwci: 2.29
+fwci: 2.3
 citations: 36
 countries: 2
+is_top_10_percent: false
+is_top_1_percent: false
 ---

@@ -18,4 +18,6 @@ show_metrics: true
 oa_status: "bronze"
 fwci: 1.9
 citations: 12
+is_top_10_percent: false
+is_top_1_percent: false
 ---

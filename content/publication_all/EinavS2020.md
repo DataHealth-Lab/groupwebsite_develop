@@ -11,4 +11,6 @@ show_metrics: true
 oa_status: "bronze"
 citations: 11
 countries: 3
+is_top_10_percent: false
+is_top_1_percent: false
 ---

@@ -17,4 +17,6 @@ oa_status: "bronze"
 fwci: 40.33
 citations: 647
 countries: 2
+is_top_10_percent: true
+is_top_1_percent: true
 ---

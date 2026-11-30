@@ -16,4 +16,6 @@ oa_status: "hybrid"
 fwci: 26.47
 citations: 396
 countries: 3
+is_top_10_percent: true
+is_top_1_percent: true
 ---

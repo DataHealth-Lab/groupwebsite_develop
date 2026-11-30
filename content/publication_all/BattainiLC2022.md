@@ -16,7 +16,9 @@ date: "2022-12-21"
 pub_keys: [unknown]
 show_metrics: true
 oa_status: "gold"
-fwci: 0.39
+fwci: 0.4
 citations: 3
 countries: 2
+is_top_10_percent: false
+is_top_1_percent: false
 ---

@@ -16,4 +16,6 @@ show_metrics: true
 oa_status: "closed"
 fwci: 3.26
 citations: 3
+is_top_10_percent: false
+is_top_1_percent: false
 ---

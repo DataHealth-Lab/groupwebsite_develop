@@ -15,4 +15,6 @@ oa_status: "diamond"
 fwci: 7.32
 citations: 156
 countries: 1
+is_top_10_percent: true
+is_top_1_percent: false
 ---

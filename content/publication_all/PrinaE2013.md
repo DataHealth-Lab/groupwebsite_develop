@@ -16,4 +16,6 @@ oa_status: "closed"
 fwci: 3.27
 citations: 90
 countries: 3
+is_top_10_percent: true
+is_top_1_percent: false
 ---
