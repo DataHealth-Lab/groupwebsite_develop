@@ -13,8 +13,8 @@ date: "2023-05-24"
 pub_keys: [covid, air pollution]
 show_metrics: true
 oa_status: "gold"
-fwci: 3.98
-citations: 44
+fwci: 4.06
+citations: 45
 countries: 1
 is_top_10_percent: true
 is_top_1_percent: false

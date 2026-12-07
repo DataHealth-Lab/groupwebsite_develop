@@ -14,7 +14,7 @@ date: "2024-06-19"
 pub_keys: [covid, vaccine]
 show_metrics: true
 oa_status: "gold"
-fwci: 1.43
+fwci: 1.41
 citations: 6
 countries: 3
 is_top_10_percent: false

@@ -10,7 +10,7 @@ date: "2026-04-21"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "closed"
-fwci: 2.31
+fwci: 2.23
 citations: 1
 countries: 4
 is_top_10_percent: false

@@ -12,8 +12,8 @@ date: "2013-01-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "gold"
-fwci: 8.56
-citations: 545
+fwci: 8.58
+citations: 554
 countries: 1
 is_top_10_percent: true
 is_top_1_percent: false

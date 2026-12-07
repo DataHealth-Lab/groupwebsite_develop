@@ -11,8 +11,8 @@ date: "2016-03-23"
 pub_keys: [tuberculosis]
 show_metrics: true
 oa_status: "gold"
-fwci: 5.7
-citations: 72
+fwci: 5.88
+citations: 74
 countries: 2
 is_top_10_percent: true
 is_top_1_percent: false

@@ -16,7 +16,7 @@ pub_keys: [critical care]
 show_metrics: true
 oa_status: "closed"
 fwci: 2.01
-citations: 61
+citations: 62
 countries: 3
 is_top_10_percent: false
 is_top_1_percent: false

@@ -13,8 +13,8 @@ date: "2021-08-20"
 pub_keys: [covid, vaccine]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 26.47
-citations: 396
+fwci: 26.38
+citations: 397
 countries: 3
 is_top_10_percent: true
 is_top_1_percent: true

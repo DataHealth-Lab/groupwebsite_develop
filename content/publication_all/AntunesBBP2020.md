@@ -14,8 +14,8 @@ date: "2020-06-01"
 pub_keys: [covid]
 show_metrics: true
 oa_status: "diamond"
-fwci: 2.86
-citations: 91
+fwci: 2.83
+citations: 93
 countries: 1
 is_top_10_percent: true
 is_top_1_percent: false

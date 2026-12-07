@@ -13,7 +13,7 @@ date: "2026-09-01"
 pub_keys: [vaccine, dengue]
 show_metrics: true
 oa_status: "gold"
-fwci: 19.43
+fwci: 18.65
 citations: 6
 countries: 3
 is_top_10_percent: true

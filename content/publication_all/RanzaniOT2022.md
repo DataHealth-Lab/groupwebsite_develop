@@ -17,8 +17,8 @@ date: "2022-07-01"
 pub_keys: [air pollution, environment]
 show_metrics: true
 oa_status: "gold"
-fwci: 0.94
-citations: 15
+fwci: 0.95
+citations: 16
 countries: 4
 is_top_10_percent: false
 is_top_1_percent: false

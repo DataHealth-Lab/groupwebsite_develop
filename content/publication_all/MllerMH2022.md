@@ -15,8 +15,8 @@ date: "2022-07-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "green"
-fwci: 14.69
-citations: 85
+fwci: 14.52
+citations: 86
 countries: 11
 is_top_10_percent: true
 is_top_1_percent: true

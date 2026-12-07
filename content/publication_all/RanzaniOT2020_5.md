@@ -13,7 +13,7 @@ date: "2020-01-01"
 pub_keys: [tuberculosis]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 7.49
+fwci: 7.47
 citations: 123
 countries: 2
 is_top_10_percent: true

@@ -13,7 +13,7 @@ date: "2025-11-15"
 pub_keys: [temperature]
 show_metrics: true
 oa_status: "green"
-fwci: 2.63
+fwci: 2.65
 citations: 9
 countries: 3
 is_top_10_percent: false

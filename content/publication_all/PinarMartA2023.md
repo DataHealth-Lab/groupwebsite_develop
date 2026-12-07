@@ -15,7 +15,7 @@ date: "2023-05-01"
 pub_keys: [environment]
 show_metrics: true
 oa_status: "gold"
-fwci: 3.02
+fwci: 3.06
 citations: 25
 countries: 3
 is_top_10_percent: true

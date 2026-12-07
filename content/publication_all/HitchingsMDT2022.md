@@ -13,7 +13,7 @@ date: "2022-06-13"
 pub_keys: [covid, vaccine]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 1.61
+fwci: 1.6
 citations: 15
 countries: 3
 is_top_10_percent: false

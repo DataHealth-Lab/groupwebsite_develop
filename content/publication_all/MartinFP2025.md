@@ -15,7 +15,7 @@ date: "2025-04-01"
 pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "green"
-fwci: 7.42
+fwci: 7.22
 citations: 18
 countries: 6
 is_top_10_percent: true

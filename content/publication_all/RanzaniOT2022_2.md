@@ -15,8 +15,8 @@ date: "2022-08-01"
 pub_keys: [environment]
 show_metrics: true
 oa_status: "gold"
-fwci: 3.64
-citations: 139
+fwci: 3.73
+citations: 141
 countries: 5
 is_top_10_percent: true
 is_top_1_percent: false

@@ -15,7 +15,7 @@ date: "2026-01-01"
 pub_keys: [temperature]
 show_metrics: true
 oa_status: "gold"
-fwci: 1.82
+fwci: 1.75
 citations: 3
 countries: 3
 is_top_10_percent: false
