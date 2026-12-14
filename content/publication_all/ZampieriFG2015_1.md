@@ -13,8 +13,8 @@ date: "2015-04-07"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "gold"
-fwci: 2.56
-citations: 124
+fwci: 2.54
+citations: 126
 countries: 2
 is_top_10_percent: true
 is_top_1_percent: false

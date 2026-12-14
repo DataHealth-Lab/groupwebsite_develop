@@ -16,8 +16,8 @@ date: "2023-06-01"
 pub_keys: [covid, critical care]
 show_metrics: true
 oa_status: "bronze"
-fwci: 1.88
-citations: 12
+fwci: 2.01
+citations: 13
 is_top_10_percent: false
 is_top_1_percent: false
 ---

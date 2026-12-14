@@ -13,8 +13,8 @@ date: "2026-10-01"
 pub_keys: [unknown]
 show_metrics: true
 oa_status: "gold"
-fwci: 1.95
-citations: 1
+fwci: 3.74
+citations: 2
 countries: 3
 is_top_10_percent: false
 is_top_1_percent: false

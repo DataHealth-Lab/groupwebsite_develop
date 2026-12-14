@@ -11,7 +11,7 @@ date: "2016-01-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "diamond"
-fwci: 2.05
+fwci: 2.03
 citations: 21
 countries: 1
 is_top_10_percent: false

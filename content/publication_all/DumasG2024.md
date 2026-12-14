@@ -14,7 +14,7 @@ date: "2024-01-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "closed"
-fwci: 1.03
+fwci: 1.01
 citations: 31
 countries: 6
 is_top_10_percent: false

@@ -10,7 +10,7 @@ date: "2022-09-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "bronze"
-citations: 47
+citations: 48
 countries: 3
 is_top_10_percent: false
 is_top_1_percent: false

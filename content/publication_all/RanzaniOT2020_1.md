@@ -12,7 +12,7 @@ date: "2020-01-03"
 pub_keys: [air pollution, environment]
 show_metrics: true
 oa_status: "gold"
-fwci: 2.87
+fwci: 2.91
 citations: 60
 countries: 3
 is_top_10_percent: true

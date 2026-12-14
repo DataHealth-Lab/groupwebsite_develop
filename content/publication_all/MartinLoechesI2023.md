@@ -14,9 +14,9 @@ date: "2023-10-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 13.5
-citations: 98
-countries: 13
+fwci: 12.65
+citations: 92
+countries: 14
 is_top_10_percent: true
 is_top_1_percent: true
 ---
