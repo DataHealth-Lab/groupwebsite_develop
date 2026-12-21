@@ -14,7 +14,7 @@ pub_keys: [covid, air pollution]
 show_metrics: true
 oa_status: "gold"
 fwci: 4.03
-citations: 45
+citations: 46
 countries: 1
 is_top_10_percent: true
 is_top_1_percent: false

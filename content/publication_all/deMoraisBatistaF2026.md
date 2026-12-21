@@ -15,8 +15,8 @@ date: "2026-02-01"
 pub_keys: [dengue]
 show_metrics: true
 oa_status: "gold"
-fwci: 8.26
-citations: 17
+fwci: 8.35
+citations: 18
 countries: 4
 is_top_10_percent: true
 is_top_1_percent: false

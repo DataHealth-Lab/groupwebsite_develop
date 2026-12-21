@@ -15,7 +15,7 @@ date: "2014-01-01"
 pub_keys: [critical care, telemedicine]
 show_metrics: true
 oa_status: "gold"
-fwci: 3.86
+fwci: 3.82
 citations: 87
 countries: 1
 is_top_10_percent: true

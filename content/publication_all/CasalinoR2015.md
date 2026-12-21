@@ -16,7 +16,7 @@ date: "2015-01-01"
 pub_keys: [unknown]
 show_metrics: true
 oa_status: "gold"
-fwci: 1.62
+fwci: 1.61
 citations: 18
 countries: 1
 is_top_10_percent: false

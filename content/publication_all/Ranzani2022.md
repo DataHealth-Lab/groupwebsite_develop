@@ -13,8 +13,8 @@ date: "2022-01-01"
 pub_keys: [critical care, telemedicine]
 show_metrics: true
 oa_status: "diamond"
-fwci: 0.95
-citations: 7
+fwci: 1.09
+citations: 8
 countries: 3
 is_top_10_percent: false
 is_top_1_percent: false

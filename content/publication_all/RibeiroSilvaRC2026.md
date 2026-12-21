@@ -15,8 +15,8 @@ date: "2026-08-18"
 pub_keys: [temperature]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 0
-citations: 0
+fwci: 2.16
+citations: 1
 countries: 3
 is_top_10_percent: false
 is_top_1_percent: false

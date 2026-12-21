@@ -13,7 +13,7 @@ date: "2025-01-01"
 pub_keys: [dengue]
 show_metrics: true
 oa_status: "diamond"
-fwci: 3.4
+fwci: 3.26
 citations: 7
 countries: 2
 is_top_10_percent: true

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T22:51:55Z",
+  "generated_at": "2026-12-21T13:09:10Z",
   "n_total": 242,
   "n_oa": 187,
-  "n_top1": 25,
-  "n_top10": 94,
+  "n_top1": 24,
+  "n_top10": 95,
   "median_fwci": 2.2,
   "p75_fwci": 4.3,
   "count_fwci_1": 148

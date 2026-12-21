@@ -9,8 +9,8 @@ date: "2022-10-01"
 pub_keys: [tuberculosis]
 show_metrics: true
 oa_status: "gold"
-fwci: 0.33
-citations: 4
+fwci: 0.43
+citations: 5
 countries: 2
 is_top_10_percent: false
 is_top_1_percent: false

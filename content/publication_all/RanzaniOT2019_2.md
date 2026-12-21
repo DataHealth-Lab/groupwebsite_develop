@@ -14,7 +14,7 @@ date: "2019-02-18"
 pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "gold"
-fwci: 4.24
+fwci: 4.21
 citations: 57
 countries: 4
 is_top_10_percent: true

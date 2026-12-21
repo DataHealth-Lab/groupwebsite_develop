@@ -13,8 +13,8 @@ date: "2025-10-01"
 pub_keys: [critical care]
 show_metrics: true
 oa_status: "gold"
-fwci: 30
-citations: 77
+fwci: 29.71
+citations: 79
 countries: 28
 is_top_10_percent: true
 is_top_1_percent: true

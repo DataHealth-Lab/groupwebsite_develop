@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T22:51:55Z",
+  "generated_at": "2026-12-21T13:09:10Z",
   "source": "openalex",
   "count": 242,
   "metrics": {
     "10.1007/s00134-020-06036-z": {
       "doi": "10.1007/s00134-020-06036-z",
-      "cited_by_count": 299,
-      "fwci": 4.523,
-      "citation_percentile": 0.9734,
+      "cited_by_count": 302,
+      "fwci": 4.4951,
+      "citation_percentile": 0.9725,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -24,11 +24,11 @@
         },
         {
           "year": 2021,
-          "count": 25
+          "count": 26
         },
         {
           "year": 2022,
-          "count": 41
+          "count": 40
         },
         {
           "year": 2023,
@@ -36,7 +36,7 @@
         },
         {
           "year": 2024,
-          "count": 59
+          "count": 60
         },
         {
           "year": 2025,
@@ -44,15 +44,15 @@
         },
         {
           "year": 2026,
-          "count": 56
+          "count": 58
         }
       ]
     },
     "10.1016/j.lana.2021.100025": {
       "doi": "10.1016/j.lana.2021.100025",
-      "cited_by_count": 210,
-      "fwci": 14.2145,
-      "citation_percentile": 0.9918,
+      "cited_by_count": 213,
+      "fwci": 14.1125,
+      "citation_percentile": 0.9917,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -85,19 +85,19 @@
         },
         {
           "year": 2025,
-          "count": 11
+          "count": 12
         },
         {
           "year": 2026,
-          "count": 9
+          "count": 11
         }
       ]
     },
     "10.1371/journal.pone.0115332": {
       "doi": "10.1371/journal.pone.0115332",
-      "cited_by_count": 196,
-      "fwci": 10.1369,
-      "citation_percentile": 0.9891,
+      "cited_by_count": 199,
+      "fwci": 10.3201,
+      "citation_percentile": 0.9896,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -126,7 +126,7 @@
         },
         {
           "year": 2024,
-          "count": 18
+          "count": 19
         },
         {
           "year": 2025,
@@ -134,15 +134,15 @@
         },
         {
           "year": 2026,
-          "count": 17
+          "count": 18
         }
       ]
     },
     "10.1016/j.envint.2020.106170": {
       "doi": "10.1016/j.envint.2020.106170",
-      "cited_by_count": 192,
-      "fwci": 1.2402,
-      "citation_percentile": 0.7988,
+      "cited_by_count": 195,
+      "fwci": 1.2546,
+      "citation_percentile": 0.8015,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -167,7 +167,7 @@
         },
         {
           "year": 2023,
-          "count": 29
+          "count": 30
         },
         {
           "year": 2024,
@@ -179,15 +179,15 @@
         },
         {
           "year": 2026,
-          "count": 39
+          "count": 41
         }
       ]
     },
     "10.1007/s00134-020-06292-z": {
       "doi": "10.1007/s00134-020-06292-z",
-      "cited_by_count": 186,
-      "fwci": 3.2422,
-      "citation_percentile": 0.9537,
+      "cited_by_count": 187,
+      "fwci": 3.2229,
+      "citation_percentile": 0.9538,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -216,7 +216,7 @@
         },
         {
           "year": 2024,
-          "count": 42
+          "count": 43
         },
         {
           "year": 2025,
@@ -230,9 +230,9 @@
     },
     "10.1371/journal.pone.0191721": {
       "doi": "10.1371/journal.pone.0191721",
-      "cited_by_count": 184,
-      "fwci": 7.9728,
-      "citation_percentile": 0.9856,
+      "cited_by_count": 186,
+      "fwci": 7.9214,
+      "citation_percentile": 0.9854,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -265,19 +265,19 @@
         },
         {
           "year": 2025,
-          "count": 41
+          "count": 42
         },
         {
           "year": 2026,
-          "count": 21
+          "count": 22
         }
       ]
     },
     "10.1016/s1473-3099(22)00140-2": {
       "doi": "10.1016/s1473-3099(22)00140-2",
-      "cited_by_count": 140,
-      "fwci": 14.5377,
-      "citation_percentile": 0.9942,
+      "cited_by_count": 141,
+      "fwci": 14.5278,
+      "citation_percentile": 0.9943,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -302,7 +302,7 @@
         },
         {
           "year": 2023,
-          "count": 43
+          "count": 44
         },
         {
           "year": 2024,
@@ -318,56 +318,11 @@
         }
       ]
     },
-    "10.1016/s2213-2600(21)00287-3": {
-      "doi": "10.1016/s2213-2600(21)00287-3",
-      "cited_by_count": 94,
-      "fwci": 5.9864,
-      "citation_percentile": 0.9722,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "bronze",
-      "countries_distinct_count": 2,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 8
-        },
-        {
-          "year": 2022,
-          "count": 39
-        },
-        {
-          "year": 2023,
-          "count": 18
-        },
-        {
-          "year": 2024,
-          "count": 14
-        },
-        {
-          "year": 2025,
-          "count": 7
-        },
-        {
-          "year": 2026,
-          "count": 8
-        }
-      ]
-    },
     "10.1038/s41591-022-01807-1": {
       "doi": "10.1038/s41591-022-01807-1",
       "cited_by_count": 86,
-      "fwci": 8.5732,
-      "citation_percentile": 0.9906,
+      "fwci": 8.5755,
+      "citation_percentile": 0.9907,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -411,8 +366,8 @@
     "10.1038/s41591-026-04294-w": {
       "doi": "10.1038/s41591-026-04294-w",
       "cited_by_count": 8,
-      "fwci": 19.9289,
-      "citation_percentile": 0.9947,
+      "fwci": 18.8439,
+      "citation_percentile": 0.9942,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -456,8 +411,8 @@
     "10.1016/j.eclinm.2026.104181": {
       "doi": "10.1016/j.eclinm.2026.104181",
       "cited_by_count": 7,
-      "fwci": 20.6881,
-      "citation_percentile": 0.9947,
+      "fwci": 19.3727,
+      "citation_percentile": 0.9942,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -501,8 +456,8 @@
     "10.1038/s41467-026-69111-x": {
       "doi": "10.1038/s41467-026-69111-x",
       "cited_by_count": 6,
-      "fwci": 17.7205,
-      "citation_percentile": 0.9928,
+      "fwci": 16.6052,
+      "citation_percentile": 0.992,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -543,12 +498,57 @@
         }
       ]
     },
+    "10.1016/j.lanplh.2026.101428": {
+      "doi": "10.1016/j.lanplh.2026.101428",
+      "cited_by_count": 6,
+      "fwci": 8.83,
+      "citation_percentile": 0.9778,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 1
+        },
+        {
+          "year": 2026,
+          "count": 5
+        }
+      ]
+    },
     "10.1136/bmjgh-2025-020909": {
       "doi": "10.1136/bmjgh-2025-020909",
       "cited_by_count": 5,
-      "fwci": 15.2934,
-      "citation_percentile": 0.9901,
-      "is_top_1_percent": true,
+      "fwci": 13.7183,
+      "citation_percentile": 0.9883,
+      "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
       "oa_status": "gold",
@@ -588,56 +588,11 @@
         }
       ]
     },
-    "10.1016/j.lanplh.2026.101428": {
-      "doi": "10.1016/j.lanplh.2026.101428",
-      "cited_by_count": 5,
-      "fwci": 7.4777,
-      "citation_percentile": 0.9669,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 0
-        },
-        {
-          "year": 2025,
-          "count": 1
-        },
-        {
-          "year": 2026,
-          "count": 4
-        }
-      ]
-    },
     "10.1016/j.jcrc.2014.11.022": {
       "doi": "10.1016/j.jcrc.2014.11.022",
-      "cited_by_count": 120,
-      "fwci": 4.0779,
-      "citation_percentile": 0.9391,
+      "cited_by_count": 122,
+      "fwci": 4.0276,
+      "citation_percentile": 0.9376,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -658,7 +613,7 @@
         },
         {
           "year": 2022,
-          "count": 19
+          "count": 20
         },
         {
           "year": 2023,
@@ -674,15 +629,15 @@
         },
         {
           "year": 2026,
-          "count": 9
+          "count": 10
         }
       ]
     },
     "10.5935/0103-507x.20200028": {
       "doi": "10.5935/0103-507x.20200028",
-      "cited_by_count": 92,
-      "fwci": 2.8861,
-      "citation_percentile": 0.9376,
+      "cited_by_count": 95,
+      "fwci": 2.9122,
+      "citation_percentile": 0.9384,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -690,16 +645,12 @@
       "countries_distinct_count": 1,
       "counts_by_year": [
         {
-          "year": 2018,
-          "count": 0
-        },
-        {
           "year": 2019,
           "count": 0
         },
         {
           "year": 2020,
-          "count": 8
+          "count": 9
         },
         {
           "year": 2021,
@@ -720,14 +671,63 @@
         {
           "year": 2025,
           "count": 3
+        },
+        {
+          "year": 2026,
+          "count": 2
+        }
+      ]
+    },
+    "10.1016/s2213-2600(21)00287-3": {
+      "doi": "10.1016/s2213-2600(21)00287-3",
+      "cited_by_count": 95,
+      "fwci": 5.8989,
+      "citation_percentile": 0.9717,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "bronze",
+      "countries_distinct_count": 2,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 8
+        },
+        {
+          "year": 2022,
+          "count": 39
+        },
+        {
+          "year": 2023,
+          "count": 18
+        },
+        {
+          "year": 2024,
+          "count": 14
+        },
+        {
+          "year": 2025,
+          "count": 7
+        },
+        {
+          "year": 2026,
+          "count": 9
         }
       ]
     },
     "10.1038/s41467-021-26459-6": {
       "doi": "10.1038/s41467-021-26459-6",
-      "cited_by_count": 81,
-      "fwci": 5.5761,
-      "citation_percentile": 0.9695,
+      "cited_by_count": 82,
+      "fwci": 5.5255,
+      "citation_percentile": 0.9692,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -764,15 +764,15 @@
         },
         {
           "year": 2026,
-          "count": 1
+          "count": 2
         }
       ]
     },
     "10.1371/journal.pntd.0010428": {
       "doi": "10.1371/journal.pntd.0010428",
       "cited_by_count": 57,
-      "fwci": 1.2984,
-      "citation_percentile": 0.816,
+      "fwci": 1.2977,
+      "citation_percentile": 0.8162,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -815,9 +815,9 @@
     },
     "10.1016/j.lana.2025.101327": {
       "doi": "10.1016/j.lana.2025.101327",
-      "cited_by_count": 17,
-      "fwci": 8.2602,
-      "citation_percentile": 0.9841,
+      "cited_by_count": 18,
+      "fwci": 8.3517,
+      "citation_percentile": 0.9847,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -854,15 +854,15 @@
         },
         {
           "year": 2026,
-          "count": 17
+          "count": 18
         }
       ]
     },
     "10.1371/journal.pone.0344186": {
       "doi": "10.1371/journal.pone.0344186",
       "cited_by_count": 3,
-      "fwci": 1.7019,
-      "citation_percentile": 0.8031,
+      "fwci": 1.5971,
+      "citation_percentile": 0.7896,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -906,8 +906,8 @@
     "10.1016/j.ijid.2026.108879": {
       "doi": "10.1016/j.ijid.2026.108879",
       "cited_by_count": 3,
-      "fwci": 2.2409,
-      "citation_percentile": 0.8508,
+      "fwci": 2.1013,
+      "citation_percentile": 0.841,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -951,8 +951,8 @@
     "10.1016/j.cmi.2021.03.002": {
       "doi": "10.1016/j.cmi.2021.03.002",
       "cited_by_count": 59,
-      "fwci": 3.0084,
-      "citation_percentile": 0.9333,
+      "fwci": 2.9868,
+      "citation_percentile": 0.9328,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -993,56 +993,11 @@
         }
       ]
     },
-    "10.1016/j.lana.2022.100335": {
-      "doi": "10.1016/j.lana.2022.100335",
-      "cited_by_count": 45,
-      "fwci": 5.1566,
-      "citation_percentile": 0.9686,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 2,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 13
-        },
-        {
-          "year": 2024,
-          "count": 11
-        },
-        {
-          "year": 2025,
-          "count": 15
-        },
-        {
-          "year": 2026,
-          "count": 6
-        }
-      ]
-    },
     "10.1016/j.lana.2024.100839": {
       "doi": "10.1016/j.lana.2024.100839",
       "cited_by_count": 29,
-      "fwci": 5.5741,
-      "citation_percentile": 0.9728,
+      "fwci": 5.4262,
+      "citation_percentile": 0.9714,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -1086,8 +1041,8 @@
     "10.1097/ccm.0000000000007186": {
       "doi": "10.1097/ccm.0000000000007186",
       "cited_by_count": 2,
-      "fwci": 4.2001,
-      "citation_percentile": 0.9167,
+      "fwci": 3.9566,
+      "citation_percentile": 0.9124,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -1131,8 +1086,8 @@
     "10.1097/ccm.0b013e31828a674a": {
       "doi": "10.1097/ccm.0b013e31828a674a",
       "cited_by_count": 73,
-      "fwci": 3.6576,
-      "citation_percentile": 0.9384,
+      "fwci": 3.6443,
+      "citation_percentile": 0.9382,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -1176,8 +1131,8 @@
     "10.1097/ccm.0b013e31826a4804": {
       "doi": "10.1097/ccm.0b013e31826a4804",
       "cited_by_count": 67,
-      "fwci": 7.3023,
-      "citation_percentile": 0.9729,
+      "fwci": 7.2838,
+      "citation_percentile": 0.9726,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -1218,11 +1173,56 @@
         }
       ]
     },
+    "10.1016/j.chest.2018.11.006": {
+      "doi": "10.1016/j.chest.2018.11.006",
+      "cited_by_count": 65,
+      "fwci": 3.7202,
+      "citation_percentile": 0.9379,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "bronze",
+      "countries_distinct_count": 4,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 6
+        },
+        {
+          "year": 2020,
+          "count": 5
+        },
+        {
+          "year": 2021,
+          "count": 12
+        },
+        {
+          "year": 2022,
+          "count": 4
+        },
+        {
+          "year": 2023,
+          "count": 10
+        },
+        {
+          "year": 2024,
+          "count": 6
+        },
+        {
+          "year": 2025,
+          "count": 9
+        },
+        {
+          "year": 2026,
+          "count": 13
+        }
+      ]
+    },
     "10.1164/rccm.201708-1717le": {
       "doi": "10.1164/rccm.201708-1717le",
       "cited_by_count": 62,
-      "fwci": 5.401,
-      "citation_percentile": 0.9675,
+      "fwci": 5.32,
+      "citation_percentile": 0.9668,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -1263,56 +1263,11 @@
         }
       ]
     },
-    "10.1016/j.chest.2018.11.006": {
-      "doi": "10.1016/j.chest.2018.11.006",
-      "cited_by_count": 62,
-      "fwci": 3.5774,
-      "citation_percentile": 0.934,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "bronze",
-      "countries_distinct_count": 4,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 6
-        },
-        {
-          "year": 2020,
-          "count": 5
-        },
-        {
-          "year": 2021,
-          "count": 11
-        },
-        {
-          "year": 2022,
-          "count": 4
-        },
-        {
-          "year": 2023,
-          "count": 10
-        },
-        {
-          "year": 2024,
-          "count": 6
-        },
-        {
-          "year": 2025,
-          "count": 9
-        },
-        {
-          "year": 2026,
-          "count": 11
-        }
-      ]
-    },
     "10.1097/ede.0000000000001014": {
       "doi": "10.1097/ede.0000000000001014",
       "cited_by_count": 61,
-      "fwci": 3.2371,
-      "citation_percentile": 0.9327,
+      "fwci": 3.2287,
+      "citation_percentile": 0.9325,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -1356,8 +1311,8 @@
     "10.1007/s00134-017-4858-1": {
       "doi": "10.1007/s00134-017-4858-1",
       "cited_by_count": 60,
-      "fwci": 4.0171,
-      "citation_percentile": 0.9481,
+      "fwci": 3.974,
+      "citation_percentile": 0.9477,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -1400,9 +1355,9 @@
     },
     "10.1093/epirev/mxz002": {
       "doi": "10.1093/epirev/mxz002",
-      "cited_by_count": 57,
-      "fwci": 0.4946,
-      "citation_percentile": 0.4533,
+      "cited_by_count": 58,
+      "fwci": 0.4913,
+      "citation_percentile": 0.4512,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -1435,7 +1390,7 @@
         },
         {
           "year": 2025,
-          "count": 10
+          "count": 11
         },
         {
           "year": 2026,
@@ -1443,11 +1398,56 @@
         }
       ]
     },
+    "10.1016/j.lana.2022.100335": {
+      "doi": "10.1016/j.lana.2022.100335",
+      "cited_by_count": 45,
+      "fwci": 5.0807,
+      "citation_percentile": 0.9679,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 2,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 13
+        },
+        {
+          "year": 2024,
+          "count": 11
+        },
+        {
+          "year": 2025,
+          "count": 15
+        },
+        {
+          "year": 2026,
+          "count": 6
+        }
+      ]
+    },
     "10.1007/s00134-023-07266-7": {
       "doi": "10.1007/s00134-023-07266-7",
       "cited_by_count": 31,
-      "fwci": 1.0128,
-      "citation_percentile": 0.7264,
+      "fwci": 0.9929,
+      "citation_percentile": 0.7258,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -1490,9 +1490,9 @@
     },
     "10.1097/aln.0000000000000222": {
       "doi": "10.1097/aln.0000000000000222",
-      "cited_by_count": 56,
-      "fwci": 3.6486,
-      "citation_percentile": 0.9283,
+      "cited_by_count": 57,
+      "fwci": 3.6039,
+      "citation_percentile": 0.9274,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -1521,7 +1521,7 @@
         },
         {
           "year": 2024,
-          "count": 5
+          "count": 6
         },
         {
           "year": 2025,
@@ -1536,8 +1536,8 @@
     "10.3390/jcm8060843": {
       "doi": "10.3390/jcm8060843",
       "cited_by_count": 50,
-      "fwci": 4.6323,
-      "citation_percentile": 0.9517,
+      "fwci": 4.5875,
+      "citation_percentile": 0.9515,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -1581,8 +1581,8 @@
     "10.1016/j.envint.2024.109230": {
       "doi": "10.1016/j.envint.2024.109230",
       "cited_by_count": 21,
-      "fwci": 2.7832,
-      "citation_percentile": 0.9163,
+      "fwci": 2.7265,
+      "citation_percentile": 0.9134,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -1626,8 +1626,8 @@
     "10.1016/j.envint.2019.105033": {
       "doi": "10.1016/j.envint.2019.105033",
       "cited_by_count": 41,
-      "fwci": 1.5233,
-      "citation_percentile": 0.7757,
+      "fwci": 1.5139,
+      "citation_percentile": 0.7743,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -1671,8 +1671,8 @@
     "10.3389/fped.2021.593847": {
       "doi": "10.3389/fped.2021.593847",
       "cited_by_count": 35,
-      "fwci": 2.2378,
-      "citation_percentile": 0.8691,
+      "fwci": 2.2311,
+      "citation_percentile": 0.8687,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -1715,9 +1715,9 @@
     },
     "10.1097/ede.0000000000001484": {
       "doi": "10.1097/ede.0000000000001484",
-      "cited_by_count": 30,
-      "fwci": 2.4953,
-      "citation_percentile": 0.9106,
+      "cited_by_count": 32,
+      "fwci": 2.5861,
+      "citation_percentile": 0.9153,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -1750,19 +1750,19 @@
         },
         {
           "year": 2025,
-          "count": 6
+          "count": 7
         },
         {
           "year": 2026,
-          "count": 3
+          "count": 4
         }
       ]
     },
     "10.1007/s00134-022-06743-9": {
       "doi": "10.1007/s00134-022-06743-9",
-      "cited_by_count": 30,
-      "fwci": 4.1093,
-      "citation_percentile": 0.9539,
+      "cited_by_count": 31,
+      "fwci": 4.0358,
+      "citation_percentile": 0.9528,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -1799,60 +1799,15 @@
         },
         {
           "year": 2026,
-          "count": 2
-        }
-      ]
-    },
-    "10.1016/j.lana.2024.100755": {
-      "doi": "10.1016/j.lana.2024.100755",
-      "cited_by_count": 17,
-      "fwci": 3.8899,
-      "citation_percentile": 0.9487,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 2
-        },
-        {
-          "year": 2025,
-          "count": 10
-        },
-        {
-          "year": 2026,
-          "count": 5
+          "count": 3
         }
       ]
     },
     "10.1016/j.envint.2025.109892": {
       "doi": "10.1016/j.envint.2025.109892",
       "cited_by_count": 8,
-      "fwci": 2.278,
-      "citation_percentile": 0.8668,
+      "fwci": 2.201,
+      "citation_percentile": 0.8603,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -1893,11 +1848,56 @@
         }
       ]
     },
+    "10.1016/j.lana.2024.100755": {
+      "doi": "10.1016/j.lana.2024.100755",
+      "cited_by_count": 17,
+      "fwci": 3.8052,
+      "citation_percentile": 0.9465,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 2
+        },
+        {
+          "year": 2025,
+          "count": 10
+        },
+        {
+          "year": 2026,
+          "count": 5
+        }
+      ]
+    },
     "10.1097/ee9.0000000000000360": {
       "doi": "10.1097/ee9.0000000000000360",
-      "cited_by_count": 15,
-      "fwci": 1.988,
-      "citation_percentile": 0.8494,
+      "cited_by_count": 16,
+      "fwci": 2.0805,
+      "citation_percentile": 0.8605,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -1934,15 +1934,15 @@
         },
         {
           "year": 2026,
-          "count": 12
+          "count": 13
         }
       ]
     },
     "10.26633/rpsp.2025.127": {
       "doi": "10.26633/rpsp.2025.127",
       "cited_by_count": 7,
-      "fwci": 3.4013,
-      "citation_percentile": 0.9213,
+      "fwci": 3.2611,
+      "citation_percentile": 0.9172,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -1986,8 +1986,8 @@
     "10.1097/ccm.0000000000000487": {
       "doi": "10.1097/ccm.0000000000000487",
       "cited_by_count": 35,
-      "fwci": 2.1463,
-      "citation_percentile": 0.8683,
+      "fwci": 2.12,
+      "citation_percentile": 0.8662,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -2031,8 +2031,8 @@
     "10.1371/journal.pone.0178022": {
       "doi": "10.1371/journal.pone.0178022",
       "cited_by_count": 34,
-      "fwci": 1.0873,
-      "citation_percentile": 0.7289,
+      "fwci": 1.0798,
+      "citation_percentile": 0.7273,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2073,56 +2073,11 @@
         }
       ]
     },
-    "10.1016/s1473-3099(21)00696-4": {
-      "doi": "10.1016/s1473-3099(21)00696-4",
-      "cited_by_count": 27,
-      "fwci": 1.7429,
-      "citation_percentile": 0.8749,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "green",
-      "countries_distinct_count": 2,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 1
-        },
-        {
-          "year": 2021,
-          "count": 2
-        },
-        {
-          "year": 2022,
-          "count": 10
-        },
-        {
-          "year": 2023,
-          "count": 8
-        },
-        {
-          "year": 2024,
-          "count": 3
-        },
-        {
-          "year": 2025,
-          "count": 2
-        },
-        {
-          "year": 2026,
-          "count": 1
-        }
-      ]
-    },
     "10.1183/23120541.00092-2017": {
       "doi": "10.1183/23120541.00092-2017",
       "cited_by_count": 30,
-      "fwci": 2.2625,
-      "citation_percentile": 0.8827,
+      "fwci": 2.2546,
+      "citation_percentile": 0.8823,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2166,8 +2121,8 @@
     "10.1186/s13054-015-0785-0": {
       "doi": "10.1186/s13054-015-0785-0",
       "cited_by_count": 28,
-      "fwci": 3.3816,
-      "citation_percentile": 0.9177,
+      "fwci": 3.3656,
+      "citation_percentile": 0.9173,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -2208,16 +2163,16 @@
         }
       ]
     },
-    "10.1513/annalsats.202005-558oc": {
-      "doi": "10.1513/annalsats.202005-558oc",
-      "cited_by_count": 25,
-      "fwci": 2.9589,
-      "citation_percentile": 0.9171,
+    "10.1016/s1473-3099(21)00696-4": {
+      "doi": "10.1016/s1473-3099(21)00696-4",
+      "cited_by_count": 27,
+      "fwci": 1.7174,
+      "citation_percentile": 0.8728,
       "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": false,
-      "oa_status": "closed",
-      "countries_distinct_count": 3,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "green",
+      "countries_distinct_count": 2,
       "counts_by_year": [
         {
           "year": 2019,
@@ -2229,35 +2184,35 @@
         },
         {
           "year": 2021,
-          "count": 5
+          "count": 2
         },
         {
           "year": 2022,
-          "count": 6
+          "count": 10
         },
         {
           "year": 2023,
-          "count": 7
+          "count": 8
         },
         {
           "year": 2024,
-          "count": 1
+          "count": 3
         },
         {
           "year": 2025,
-          "count": 1
+          "count": 2
         },
         {
           "year": 2026,
-          "count": 4
+          "count": 1
         }
       ]
     },
     "10.1007/s00134-022-06894-9": {
       "doi": "10.1007/s00134-022-06894-9",
       "cited_by_count": 22,
-      "fwci": 2.3756,
-      "citation_percentile": 0.8912,
+      "fwci": 2.3323,
+      "citation_percentile": 0.8889,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2301,8 +2256,8 @@
     "10.1371/journal.pmed.1004136": {
       "doi": "10.1371/journal.pmed.1004136",
       "cited_by_count": 22,
-      "fwci": 2.2858,
-      "citation_percentile": 0.8984,
+      "fwci": 2.2599,
+      "citation_percentile": 0.897,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2346,8 +2301,8 @@
     "10.1136/thorax-2024-221988": {
       "doi": "10.1136/thorax-2024-221988",
       "cited_by_count": 5,
-      "fwci": 0.4906,
-      "citation_percentile": 0.5031,
+      "fwci": 0.471,
+      "citation_percentile": 0.4928,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -2391,8 +2346,8 @@
     "10.1097/ccm.0b013e31828a453b": {
       "doi": "10.1097/ccm.0b013e31828a453b",
       "cited_by_count": 26,
-      "fwci": 1.7326,
-      "citation_percentile": 0.8532,
+      "fwci": 1.7262,
+      "citation_percentile": 0.8524,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -2433,11 +2388,56 @@
         }
       ]
     },
+    "10.1513/annalsats.202005-558oc": {
+      "doi": "10.1513/annalsats.202005-558oc",
+      "cited_by_count": 25,
+      "fwci": 2.9088,
+      "citation_percentile": 0.9158,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": false,
+      "oa_status": "closed",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 1
+        },
+        {
+          "year": 2021,
+          "count": 5
+        },
+        {
+          "year": 2022,
+          "count": 6
+        },
+        {
+          "year": 2023,
+          "count": 7
+        },
+        {
+          "year": 2024,
+          "count": 1
+        },
+        {
+          "year": 2025,
+          "count": 1
+        },
+        {
+          "year": 2026,
+          "count": 4
+        }
+      ]
+    },
     "10.1097/ccm.0000000000003724": {
       "doi": "10.1097/ccm.0000000000003724",
-      "cited_by_count": 22,
-      "fwci": 1.259,
-      "citation_percentile": 0.7446,
+      "cited_by_count": 23,
+      "fwci": 1.2539,
+      "citation_percentile": 0.7441,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -2462,7 +2462,7 @@
         },
         {
           "year": 2023,
-          "count": 5
+          "count": 6
         },
         {
           "year": 2024,
@@ -2480,9 +2480,9 @@
     },
     "10.2105/ajph.2022.306812": {
       "doi": "10.2105/ajph.2022.306812",
-      "cited_by_count": 18,
-      "fwci": 1.9848,
-      "citation_percentile": 0.8484,
+      "cited_by_count": 19,
+      "fwci": 2.0844,
+      "citation_percentile": 0.8583,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2507,7 +2507,7 @@
         },
         {
           "year": 2023,
-          "count": 5
+          "count": 6
         },
         {
           "year": 2024,
@@ -2526,8 +2526,8 @@
     "10.1007/s00134-023-07039-2": {
       "doi": "10.1007/s00134-023-07039-2",
       "cited_by_count": 13,
-      "fwci": 2.0077,
-      "citation_percentile": 0.8542,
+      "fwci": 1.9718,
+      "citation_percentile": 0.8511,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2571,8 +2571,8 @@
     "10.1371/journal.pone.0118357": {
       "doi": "10.1371/journal.pone.0118357",
       "cited_by_count": 18,
-      "fwci": 1.6153,
-      "citation_percentile": 0.8338,
+      "fwci": 1.6101,
+      "citation_percentile": 0.8332,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2616,8 +2616,8 @@
     "10.1136/bmj-2022-070102": {
       "doi": "10.1136/bmj-2022-070102",
       "cited_by_count": 15,
-      "fwci": 1.6274,
-      "citation_percentile": 0.8431,
+      "fwci": 1.6142,
+      "citation_percentile": 0.8416,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2661,8 +2661,8 @@
     "10.62675/2965-2774.20250339": {
       "doi": "10.62675/2965-2774.20250339",
       "cited_by_count": 3,
-      "fwci": 0.972,
-      "citation_percentile": 0.7157,
+      "fwci": 0.9346,
+      "citation_percentile": 0.708,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2706,8 +2706,8 @@
     "10.1007/s00134-025-08054-1": {
       "doi": "10.1007/s00134-025-08054-1",
       "cited_by_count": 3,
-      "fwci": 1.4577,
-      "citation_percentile": 0.775,
+      "fwci": 1.3919,
+      "citation_percentile": 0.7663,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -2751,8 +2751,8 @@
     "10.1371/journal.pone.0246072": {
       "doi": "10.1371/journal.pone.0246072",
       "cited_by_count": 14,
-      "fwci": 0.9296,
-      "citation_percentile": 0.7075,
+      "fwci": 0.9258,
+      "citation_percentile": 0.7065,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2793,16 +2793,16 @@
         }
       ]
     },
-    "10.1002/jmv.29862": {
-      "doi": "10.1002/jmv.29862",
-      "cited_by_count": 7,
-      "fwci": 1.3398,
-      "citation_percentile": 0.7783,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
+    "10.1007/s00134-017-4857-2": {
+      "doi": "10.1007/s00134-017-4857-2",
+      "cited_by_count": 13,
+      "fwci": "NA",
+      "citation_percentile": "NA",
+      "is_top_1_percent": null,
+      "is_top_10_percent": null,
       "is_oa": true,
-      "oa_status": "hybrid",
-      "countries_distinct_count": 1,
+      "oa_status": "bronze",
+      "countries_distinct_count": 3,
       "counts_by_year": [
         {
           "year": 2019,
@@ -2810,11 +2810,11 @@
         },
         {
           "year": 2020,
-          "count": 0
+          "count": 1
         },
         {
           "year": 2021,
-          "count": 0
+          "count": 2
         },
         {
           "year": 2022,
@@ -2822,19 +2822,19 @@
         },
         {
           "year": 2023,
-          "count": 0
+          "count": 1
         },
         {
           "year": 2024,
-          "count": 1
+          "count": 0
         },
         {
           "year": 2025,
-          "count": 5
+          "count": 2
         },
         {
           "year": 2026,
-          "count": 1
+          "count": 4
         }
       ]
     },
@@ -2886,8 +2886,8 @@
     "10.1111/aas.12690": {
       "doi": "10.1111/aas.12690",
       "cited_by_count": 12,
-      "fwci": 1.304,
-      "citation_percentile": 0.7928,
+      "fwci": 1.2892,
+      "citation_percentile": 0.7903,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -2931,8 +2931,8 @@
     "10.1136/bmjgh-2022-009997": {
       "doi": "10.1136/bmjgh-2022-009997",
       "cited_by_count": 9,
-      "fwci": 1.3239,
-      "citation_percentile": 0.7584,
+      "fwci": 1.3014,
+      "citation_percentile": 0.756,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -2973,11 +2973,56 @@
         }
       ]
     },
+    "10.1002/jmv.29862": {
+      "doi": "10.1002/jmv.29862",
+      "cited_by_count": 7,
+      "fwci": 1.3112,
+      "citation_percentile": 0.7745,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "countries_distinct_count": 1,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 1
+        },
+        {
+          "year": 2025,
+          "count": 5
+        },
+        {
+          "year": 2026,
+          "count": 1
+        }
+      ]
+    },
     "10.1371/currents.dis.156b98022b9421098142a4b31879d866": {
       "doi": "10.1371/currents.dis.156b98022b9421098142a4b31879d866",
       "cited_by_count": 12,
-      "fwci": 0.4388,
-      "citation_percentile": 0.6262,
+      "fwci": 0.434,
+      "citation_percentile": 0.6237,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3018,101 +3063,11 @@
         }
       ]
     },
-    "10.1183/13993003.00620-2021": {
-      "doi": "10.1183/13993003.00620-2021",
-      "cited_by_count": 12,
-      "fwci": 0.8724,
-      "citation_percentile": 0.6867,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "bronze",
-      "countries_distinct_count": 4,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 2
-        },
-        {
-          "year": 2023,
-          "count": 2
-        },
-        {
-          "year": 2024,
-          "count": 2
-        },
-        {
-          "year": 2025,
-          "count": 3
-        },
-        {
-          "year": 2026,
-          "count": 3
-        }
-      ]
-    },
-    "10.1007/s00134-017-4857-2": {
-      "doi": "10.1007/s00134-017-4857-2",
-      "cited_by_count": 12,
-      "fwci": "NA",
-      "citation_percentile": "NA",
-      "is_top_1_percent": null,
-      "is_top_10_percent": null,
-      "is_oa": true,
-      "oa_status": "bronze",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 1
-        },
-        {
-          "year": 2021,
-          "count": 2
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 1
-        },
-        {
-          "year": 2024,
-          "count": 0
-        },
-        {
-          "year": 2025,
-          "count": 2
-        },
-        {
-          "year": 2026,
-          "count": 3
-        }
-      ]
-    },
     "10.31744/einstein_journal/2024rw0352": {
       "doi": "10.31744/einstein_journal/2024rw0352",
       "cited_by_count": 6,
-      "fwci": 0.3377,
-      "citation_percentile": 0.326,
+      "fwci": 0.3301,
+      "citation_percentile": 0.3193,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3156,8 +3111,8 @@
     "10.1093/ije/dyae041": {
       "doi": "10.1093/ije/dyae041",
       "cited_by_count": 6,
-      "fwci": 0.7952,
-      "citation_percentile": 0.5899,
+      "fwci": 0.779,
+      "citation_percentile": 0.5841,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3201,8 +3156,8 @@
     "10.1038/s41467-024-49285-y": {
       "doi": "10.1038/s41467-024-49285-y",
       "cited_by_count": 6,
-      "fwci": 1.3729,
-      "citation_percentile": 0.7764,
+      "fwci": 1.343,
+      "citation_percentile": 0.7718,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3246,8 +3201,8 @@
     "10.1136/bmjopen-2023-072314": {
       "doi": "10.1136/bmjopen-2023-072314",
       "cited_by_count": 6,
-      "fwci": 1.3656,
-      "citation_percentile": 0.7744,
+      "fwci": 1.3245,
+      "citation_percentile": 0.7679,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3291,8 +3246,8 @@
     "10.5811/westjem.45138": {
       "doi": "10.5811/westjem.45138",
       "cited_by_count": 2,
-      "fwci": 0.9848,
-      "citation_percentile": 0.7262,
+      "fwci": 0.9372,
+      "citation_percentile": 0.7175,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3336,8 +3291,8 @@
     "10.1097/ccm.0000000000006868": {
       "doi": "10.1097/ccm.0000000000006868",
       "cited_by_count": 2,
-      "fwci": 0.7793,
-      "citation_percentile": 0.6459,
+      "fwci": 0.7521,
+      "citation_percentile": 0.6402,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -3378,11 +3333,56 @@
         }
       ]
     },
+    "10.1183/13993003.00620-2021": {
+      "doi": "10.1183/13993003.00620-2021",
+      "cited_by_count": 12,
+      "fwci": 0.8645,
+      "citation_percentile": 0.6846,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "bronze",
+      "countries_distinct_count": 4,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 2
+        },
+        {
+          "year": 2023,
+          "count": 2
+        },
+        {
+          "year": 2024,
+          "count": 2
+        },
+        {
+          "year": 2025,
+          "count": 3
+        },
+        {
+          "year": 2026,
+          "count": 3
+        }
+      ]
+    },
     "10.3390/microorganisms5030062": {
       "doi": "10.3390/microorganisms5030062",
       "cited_by_count": 11,
-      "fwci": 0.5221,
-      "citation_percentile": 0.6616,
+      "fwci": 0.5203,
+      "citation_percentile": 0.6609,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3516,8 +3516,8 @@
     "10.1097/shk.0000000000001237": {
       "doi": "10.1097/shk.0000000000001237",
       "cited_by_count": 9,
-      "fwci": 1.0433,
-      "citation_percentile": 0.743,
+      "fwci": 1.0354,
+      "citation_percentile": 0.7409,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -3561,8 +3561,8 @@
     "10.1016/j.bja.2018.07.039": {
       "doi": "10.1016/j.bja.2018.07.039",
       "cited_by_count": 9,
-      "fwci": 0.447,
-      "citation_percentile": 0.6,
+      "fwci": 0.4426,
+      "citation_percentile": 0.5964,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3693,10 +3693,145 @@
         }
       ]
     },
+    "10.1016/j.lana.2024.100827": {
+      "doi": "10.1016/j.lana.2024.100827",
+      "cited_by_count": 4,
+      "fwci": 0.8806,
+      "citation_percentile": 0.6701,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 0
+        },
+        {
+          "year": 2026,
+          "count": 4
+        }
+      ]
+    },
+    "10.1093/aje/kwae303": {
+      "doi": "10.1093/aje/kwae303",
+      "cited_by_count": 4,
+      "fwci": 0.6337,
+      "citation_percentile": 0.6376,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 1
+        },
+        {
+          "year": 2026,
+          "count": 3
+        }
+      ]
+    },
+    "10.1016/j.jcrc.2020.06.012": {
+      "doi": "10.1016/j.jcrc.2020.06.012",
+      "cited_by_count": 7,
+      "fwci": 0.2842,
+      "citation_percentile": 0.5105,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": false,
+      "oa_status": "closed",
+      "countries_distinct_count": 6,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 2
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 3
+        },
+        {
+          "year": 2026,
+          "count": 2
+        }
+      ]
+    },
     "10.3389/fpubh.2023.1126461": {
       "doi": "10.3389/fpubh.2023.1126461",
       "cited_by_count": 5,
-      "fwci": 0.207,
+      "fwci": 0.2056,
       "citation_percentile": 0.2314,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
@@ -3738,101 +3873,11 @@
         }
       ]
     },
-    "10.1016/j.lana.2024.100827": {
-      "doi": "10.1016/j.lana.2024.100827",
-      "cited_by_count": 4,
-      "fwci": 0.9104,
-      "citation_percentile": 0.6778,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 0
-        },
-        {
-          "year": 2025,
-          "count": 0
-        },
-        {
-          "year": 2026,
-          "count": 4
-        }
-      ]
-    },
-    "10.1016/j.jcrc.2020.06.012": {
-      "doi": "10.1016/j.jcrc.2020.06.012",
-      "cited_by_count": 7,
-      "fwci": 0.2854,
-      "citation_percentile": 0.5117,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": false,
-      "oa_status": "closed",
-      "countries_distinct_count": 6,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 2
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 0
-        },
-        {
-          "year": 2025,
-          "count": 3
-        },
-        {
-          "year": 2026,
-          "count": 2
-        }
-      ]
-    },
     "10.1186/s40635-018-0206-1": {
       "doi": "10.1186/s40635-018-0206-1",
       "cited_by_count": 6,
-      "fwci": 0.6954,
-      "citation_percentile": 0.68,
+      "fwci": 0.6918,
+      "citation_percentile": 0.6789,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -3918,56 +3963,11 @@
         }
       ]
     },
-    "10.1093/aje/kwae303": {
-      "doi": "10.1093/aje/kwae303",
-      "cited_by_count": 3,
-      "fwci": 0.4902,
-      "citation_percentile": 0.5717,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "hybrid",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 0
-        },
-        {
-          "year": 2025,
-          "count": 0
-        },
-        {
-          "year": 2026,
-          "count": 3
-        }
-      ]
-    },
     "10.1183/1025448x.10002511": {
       "doi": "10.1183/1025448x.10002511",
       "cited_by_count": 3,
-      "fwci": 3.3026,
-      "citation_percentile": 0.8524,
+      "fwci": 3.2882,
+      "citation_percentile": 0.8511,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -4011,8 +4011,8 @@
     "10.1016/j.chest.2023.10.011": {
       "doi": "10.1016/j.chest.2023.10.011",
       "cited_by_count": 3,
-      "fwci": 0.4666,
-      "citation_percentile": 0.5307,
+      "fwci": 0.455,
+      "citation_percentile": 0.5243,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -4101,8 +4101,8 @@
     "10.3390/diagnostics13010017": {
       "doi": "10.3390/diagnostics13010017",
       "cited_by_count": 3,
-      "fwci": 0.4025,
-      "citation_percentile": 0.4983,
+      "fwci": 0.4012,
+      "citation_percentile": 0.497,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -4146,8 +4146,8 @@
     "10.1111/anae.14413": {
       "doi": "10.1111/anae.14413",
       "cited_by_count": 2,
-      "fwci": 0.507,
-      "citation_percentile": 0.6253,
+      "fwci": 0.5014,
+      "citation_percentile": 0.6233,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -4191,8 +4191,8 @@
     "10.3389/fpubh.2022.1017337": {
       "doi": "10.3389/fpubh.2022.1017337",
       "cited_by_count": 2,
-      "fwci": 0.2177,
-      "citation_percentile": 0.4029,
+      "fwci": 0.2168,
+      "citation_percentile": 0.4013,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -4236,8 +4236,8 @@
     "10.1001/jama.2016.11332": {
       "doi": "10.1001/jama.2016.11332",
       "cited_by_count": 1,
-      "fwci": 0.2138,
-      "citation_percentile": 0.512,
+      "fwci": 0.2126,
+      "citation_percentile": 0.5112,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -4340,9 +4340,9 @@
     },
     "10.1016/s0140-6736(15)60733-4": {
       "doi": "10.1016/s0140-6736(15)60733-4",
-      "cited_by_count": 677,
-      "fwci": 5.3456,
-      "citation_percentile": 0.9831,
+      "cited_by_count": 681,
+      "fwci": 5.3211,
+      "citation_percentile": 0.9825,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -4367,7 +4367,7 @@
         },
         {
           "year": 2023,
-          "count": 62
+          "count": 63
         },
         {
           "year": 2024,
@@ -4375,18 +4375,18 @@
         },
         {
           "year": 2025,
-          "count": 70
+          "count": 71
         },
         {
           "year": 2026,
-          "count": 64
+          "count": 66
         }
       ]
     },
     "10.1016/s2213-2600(20)30560-9": {
       "doi": "10.1016/s2213-2600(20)30560-9",
-      "cited_by_count": 644,
-      "fwci": 40.4563,
+      "cited_by_count": 651,
+      "fwci": 40.172,
       "citation_percentile": 0.9983,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
@@ -4404,11 +4404,11 @@
         },
         {
           "year": 2021,
-          "count": 152
+          "count": 151
         },
         {
           "year": 2022,
-          "count": 175
+          "count": 176
         },
         {
           "year": 2023,
@@ -4424,15 +4424,15 @@
         },
         {
           "year": 2026,
-          "count": 44
+          "count": 51
         }
       ]
     },
     "10.1371/journal.pone.0059321": {
       "doi": "10.1371/journal.pone.0059321",
-      "cited_by_count": 560,
-      "fwci": 8.4703,
-      "citation_percentile": 0.9849,
+      "cited_by_count": 565,
+      "fwci": 8.4483,
+      "citation_percentile": 0.9848,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -4465,19 +4465,19 @@
         },
         {
           "year": 2025,
-          "count": 61
+          "count": 62
         },
         {
           "year": 2026,
-          "count": 81
+          "count": 85
         }
       ]
     },
     "10.1136/bmj.n2015": {
       "doi": "10.1136/bmj.n2015",
       "cited_by_count": 376,
-      "fwci": 25.5672,
-      "citation_percentile": 0.9965,
+      "fwci": 25.3875,
+      "citation_percentile": 0.9964,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -4520,9 +4520,9 @@
     },
     "10.1016/s2213-2600(23)00239-4": {
       "doi": "10.1016/s2213-2600(23)00239-4",
-      "cited_by_count": 340,
-      "fwci": 11.8858,
-      "citation_percentile": 0.9959,
+      "cited_by_count": 341,
+      "fwci": 11.7149,
+      "citation_percentile": 0.9958,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -4559,14 +4559,14 @@
         },
         {
           "year": 2026,
-          "count": 104
+          "count": 105
         }
       ]
     },
     "10.1001/jama.2025.20516": {
       "doi": "10.1001/jama.2025.20516",
-      "cited_by_count": 248,
-      "fwci": 96.6327,
+      "cited_by_count": 255,
+      "fwci": 95.9753,
       "citation_percentile": 0.9999,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
@@ -4604,14 +4604,14 @@
         },
         {
           "year": 2026,
-          "count": 241
+          "count": 248
         }
       ]
     },
     "10.1007/s00134-025-07840-1": {
       "doi": "10.1007/s00134-025-07840-1",
-      "cited_by_count": 104,
-      "fwci": 40.7284,
+      "cited_by_count": 107,
+      "fwci": 40.2353,
       "citation_percentile": 0.9993,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
@@ -4645,19 +4645,19 @@
         },
         {
           "year": 2025,
-          "count": 22
+          "count": 23
         },
         {
           "year": 2026,
-          "count": 82
+          "count": 84
         }
       ]
     },
     "10.1001/jamanetworkopen.2025.45040": {
       "doi": "10.1001/jamanetworkopen.2025.45040",
-      "cited_by_count": 77,
-      "fwci": 30.0029,
-      "citation_percentile": 0.999,
+      "cited_by_count": 79,
+      "fwci": 29.7065,
+      "citation_percentile": 0.9989,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -4694,14 +4694,14 @@
         },
         {
           "year": 2026,
-          "count": 72
+          "count": 74
         }
       ]
     },
     "10.1186/s13054-025-05392-w": {
       "doi": "10.1186/s13054-025-05392-w",
-      "cited_by_count": 54,
-      "fwci": 34.2877,
+      "cited_by_count": 56,
+      "fwci": 34.8396,
       "citation_percentile": 0.9993,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
@@ -4727,7 +4727,7 @@
         },
         {
           "year": 2023,
-          "count": 1
+          "count": 0
         },
         {
           "year": 2024,
@@ -4739,15 +4739,15 @@
         },
         {
           "year": 2026,
-          "count": 39
+          "count": 42
         }
       ]
     },
     "10.1007/s00134-025-08058-x": {
       "doi": "10.1007/s00134-025-08058-x",
-      "cited_by_count": 51,
-      "fwci": 24.6765,
-      "citation_percentile": 0.9981,
+      "cited_by_count": 54,
+      "fwci": 25.224,
+      "citation_percentile": 0.9982,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -4784,15 +4784,15 @@
         },
         {
           "year": 2026,
-          "count": 49
+          "count": 52
         }
       ]
     },
     "10.1016/s1473-3099(25)00382-2": {
       "doi": "10.1016/s1473-3099(25)00382-2",
-      "cited_by_count": 49,
-      "fwci": 23.3229,
-      "citation_percentile": 0.9984,
+      "cited_by_count": 52,
+      "fwci": 23.663,
+      "citation_percentile": 0.9985,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -4829,15 +4829,15 @@
         },
         {
           "year": 2026,
-          "count": 45
+          "count": 48
         }
       ]
     },
     "10.1513/annalsats.201407-305oc": {
       "doi": "10.1513/annalsats.201407-305oc",
-      "cited_by_count": 222,
-      "fwci": 10.652,
-      "citation_percentile": 0.9913,
+      "cited_by_count": 223,
+      "fwci": 10.7524,
+      "citation_percentile": 0.9915,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -4880,8 +4880,8 @@
     },
     "10.1016/s2213-2600(15)00326-4": {
       "doi": "10.1016/s2213-2600(15)00326-4",
-      "cited_by_count": 221,
-      "fwci": 15.9939,
+      "cited_by_count": 223,
+      "fwci": 15.9304,
       "citation_percentile": 0.9956,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
@@ -4895,7 +4895,7 @@
         },
         {
           "year": 2020,
-          "count": 17
+          "count": 18
         },
         {
           "year": 2021,
@@ -4919,14 +4919,14 @@
         },
         {
           "year": 2026,
-          "count": 20
+          "count": 21
         }
       ]
     },
     "10.1164/rccm.201611-2262oc": {
       "doi": "10.1164/rccm.201611-2262oc",
-      "cited_by_count": 194,
-      "fwci": 15.8228,
+      "cited_by_count": 195,
+      "fwci": 15.7231,
       "citation_percentile": 0.9953,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
@@ -4960,7 +4960,7 @@
         },
         {
           "year": 2025,
-          "count": 9
+          "count": 10
         },
         {
           "year": 2026,
@@ -4971,8 +4971,8 @@
     "10.1007/s00134-013-3131-5": {
       "doi": "10.1007/s00134-013-3131-5",
       "cited_by_count": 155,
-      "fwci": 9.0726,
-      "citation_percentile": 0.9865,
+      "fwci": 9.0148,
+      "citation_percentile": 0.9863,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -5015,9 +5015,9 @@
     },
     "10.1371/journal.pmed.1004079": {
       "doi": "10.1371/journal.pmed.1004079",
-      "cited_by_count": 138,
-      "fwci": 3.5903,
-      "citation_percentile": 0.9556,
+      "cited_by_count": 139,
+      "fwci": 3.563,
+      "citation_percentile": 0.9551,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5054,15 +5054,15 @@
         },
         {
           "year": 2026,
-          "count": 56
+          "count": 57
         }
       ]
     },
     "10.1016/s1473-3099(19)30518-3": {
       "doi": "10.1016/s1473-3099(19)30518-3",
-      "cited_by_count": 121,
-      "fwci": 7.4521,
-      "citation_percentile": 0.9842,
+      "cited_by_count": 123,
+      "fwci": 7.4014,
+      "citation_percentile": 0.9841,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5091,7 +5091,7 @@
         },
         {
           "year": 2024,
-          "count": 13
+          "count": 15
         },
         {
           "year": 2025,
@@ -5106,8 +5106,8 @@
     "10.1038/s41467-022-33169-0": {
       "doi": "10.1038/s41467-022-33169-0",
       "cited_by_count": 107,
-      "fwci": 10.7759,
-      "citation_percentile": 0.9913,
+      "fwci": 10.6537,
+      "citation_percentile": 0.9911,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5150,8 +5150,8 @@
     },
     "10.1007/s00134-023-07210-9": {
       "doi": "10.1007/s00134-023-07210-9",
-      "cited_by_count": 92,
-      "fwci": 12.6489,
+      "cited_by_count": 93,
+      "fwci": 12.4536,
       "citation_percentile": 0.9948,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
@@ -5189,15 +5189,15 @@
         },
         {
           "year": 2026,
-          "count": 41
+          "count": 42
         }
       ]
     },
     "10.1007/s00134-022-06660-x": {
       "doi": "10.1007/s00134-022-06660-x",
-      "cited_by_count": 86,
-      "fwci": 14.7459,
-      "citation_percentile": 0.996,
+      "cited_by_count": 88,
+      "fwci": 14.7674,
+      "citation_percentile": 0.9959,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5230,19 +5230,19 @@
         },
         {
           "year": 2025,
-          "count": 31
+          "count": 32
         },
         {
           "year": 2026,
-          "count": 20
+          "count": 21
         }
       ]
     },
     "10.1001/jama.2024.20651": {
       "doi": "10.1001/jama.2024.20651",
       "cited_by_count": 53,
-      "fwci": 12.5437,
-      "citation_percentile": 0.9948,
+      "fwci": 12.137,
+      "citation_percentile": 0.9944,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5285,9 +5285,9 @@
     },
     "10.1056/evidoa2500244": {
       "doi": "10.1056/evidoa2500244",
-      "cited_by_count": 5,
-      "fwci": 3.7464,
-      "citation_percentile": 0.9226,
+      "cited_by_count": 6,
+      "fwci": 4.267,
+      "citation_percentile": 0.9392,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5324,14 +5324,14 @@
         },
         {
           "year": 2026,
-          "count": 5
+          "count": 6
         }
       ]
     },
     "10.1038/s41467-023-38469-7": {
       "doi": "10.1038/s41467-023-38469-7",
-      "cited_by_count": 45,
-      "fwci": 4.0315,
+      "cited_by_count": 46,
+      "fwci": 4.025,
       "citation_percentile": 0.9633,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
@@ -5369,15 +5369,15 @@
         },
         {
           "year": 2026,
-          "count": 8
+          "count": 9
         }
       ]
     },
     "10.1001/jamanetworkopen.2025.48060": {
       "doi": "10.1001/jamanetworkopen.2025.48060",
       "cited_by_count": 21,
-      "fwci": 13.1204,
-      "citation_percentile": 0.9948,
+      "fwci": 13.3024,
+      "citation_percentile": 0.995,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5402,7 +5402,7 @@
         },
         {
           "year": 2023,
-          "count": 1
+          "count": 0
         },
         {
           "year": 2024,
@@ -5414,15 +5414,15 @@
         },
         {
           "year": 2026,
-          "count": 19
+          "count": 20
         }
       ]
     },
     "10.1007/s00134-025-07884-3": {
       "doi": "10.1007/s00134-025-07884-3",
-      "cited_by_count": 19,
-      "fwci": 7.4408,
-      "citation_percentile": 0.9819,
+      "cited_by_count": 20,
+      "fwci": 7.5206,
+      "citation_percentile": 0.9822,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5459,15 +5459,15 @@
         },
         {
           "year": 2026,
-          "count": 15
+          "count": 16
         }
       ]
     },
     "10.1378/chest.12-1235": {
       "doi": "10.1378/chest.12-1235",
-      "cited_by_count": 95,
-      "fwci": 3.2358,
-      "citation_percentile": 0.9167,
+      "cited_by_count": 96,
+      "fwci": 3.2072,
+      "citation_percentile": 0.9157,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -5504,15 +5504,15 @@
         },
         {
           "year": 2026,
-          "count": 5
+          "count": 6
         }
       ]
     },
     "10.1186/s12916-016-0584-8": {
       "doi": "10.1186/s12916-016-0584-8",
-      "cited_by_count": 73,
-      "fwci": 5.7891,
-      "citation_percentile": 0.9717,
+      "cited_by_count": 74,
+      "fwci": 5.7468,
+      "citation_percentile": 0.9714,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5549,15 +5549,15 @@
         },
         {
           "year": 2026,
-          "count": 6
+          "count": 7
         }
       ]
     },
     "10.1513/annalsats.201603-154oc": {
       "doi": "10.1513/annalsats.201603-154oc",
       "cited_by_count": 69,
-      "fwci": 2.3186,
-      "citation_percentile": 0.8653,
+      "fwci": 2.2951,
+      "citation_percentile": 0.8638,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -5600,7 +5600,7 @@
     },
     "10.1136/bmjgh-2021-005639": {
       "doi": "10.1136/bmjgh-2021-005639",
-      "cited_by_count": 56,
+      "cited_by_count": 57,
       "fwci": "NA",
       "citation_percentile": "NA",
       "is_top_1_percent": null,
@@ -5631,7 +5631,7 @@
         },
         {
           "year": 2024,
-          "count": 13
+          "count": 14
         },
         {
           "year": 2025,
@@ -5690,9 +5690,9 @@
     },
     "10.1016/j.ijid.2025.108023": {
       "doi": "10.1016/j.ijid.2025.108023",
-      "cited_by_count": 13,
-      "fwci": 6.3166,
-      "citation_percentile": 0.9729,
+      "cited_by_count": 15,
+      "fwci": 6.9881,
+      "citation_percentile": 0.9782,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5729,15 +5729,15 @@
         },
         {
           "year": 2026,
-          "count": 11
+          "count": 13
         }
       ]
     },
     "10.1016/j.ccrj.2026.100193": {
       "doi": "10.1016/j.ccrj.2026.100193",
       "cited_by_count": 2,
-      "fwci": 5.9109,
-      "citation_percentile": 0.9325,
+      "fwci": 5.5606,
+      "citation_percentile": 0.9281,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5781,8 +5781,8 @@
     "10.5935/0103-507x.20130047": {
       "doi": "10.5935/0103-507x.20130047",
       "cited_by_count": 65,
-      "fwci": 1.7373,
-      "citation_percentile": 0.8536,
+      "fwci": 1.7316,
+      "citation_percentile": 0.853,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -5826,8 +5826,8 @@
     "10.1183/13993003.01656-2017": {
       "doi": "10.1183/13993003.01656-2017",
       "cited_by_count": 65,
-      "fwci": 3.4845,
-      "citation_percentile": 0.9337,
+      "fwci": 3.4323,
+      "citation_percentile": 0.9325,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -5868,101 +5868,11 @@
         }
       ]
     },
-    "10.1001/jamanetworkopen.2019.18504": {
-      "doi": "10.1001/jamanetworkopen.2019.18504",
-      "cited_by_count": 60,
-      "fwci": 2.9071,
-      "citation_percentile": 0.9229,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 5
-        },
-        {
-          "year": 2021,
-          "count": 9
-        },
-        {
-          "year": 2022,
-          "count": 9
-        },
-        {
-          "year": 2023,
-          "count": 9
-        },
-        {
-          "year": 2024,
-          "count": 12
-        },
-        {
-          "year": 2025,
-          "count": 8
-        },
-        {
-          "year": 2026,
-          "count": 8
-        }
-      ]
-    },
-    "10.1186/s13054-019-2348-2": {
-      "doi": "10.1186/s13054-019-2348-2",
-      "cited_by_count": 57,
-      "fwci": 4.2366,
-      "citation_percentile": 0.9445,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 4,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 2
-        },
-        {
-          "year": 2020,
-          "count": 5
-        },
-        {
-          "year": 2021,
-          "count": 9
-        },
-        {
-          "year": 2022,
-          "count": 7
-        },
-        {
-          "year": 2023,
-          "count": 7
-        },
-        {
-          "year": 2024,
-          "count": 8
-        },
-        {
-          "year": 2025,
-          "count": 10
-        },
-        {
-          "year": 2026,
-          "count": 9
-        }
-      ]
-    },
     "10.1097/ccm.0b013e3182711b52": {
       "doi": "10.1097/ccm.0b013e3182711b52",
-      "cited_by_count": 61,
-      "fwci": 1.9955,
-      "citation_percentile": 0.8585,
+      "cited_by_count": 62,
+      "fwci": 1.9941,
+      "citation_percentile": 0.8584,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -6003,11 +5913,101 @@
         }
       ]
     },
+    "10.1001/jamanetworkopen.2019.18504": {
+      "doi": "10.1001/jamanetworkopen.2019.18504",
+      "cited_by_count": 61,
+      "fwci": 2.8725,
+      "citation_percentile": 0.9217,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 5
+        },
+        {
+          "year": 2021,
+          "count": 9
+        },
+        {
+          "year": 2022,
+          "count": 9
+        },
+        {
+          "year": 2023,
+          "count": 9
+        },
+        {
+          "year": 2024,
+          "count": 12
+        },
+        {
+          "year": 2025,
+          "count": 8
+        },
+        {
+          "year": 2026,
+          "count": 9
+        }
+      ]
+    },
+    "10.1186/s13054-019-2348-2": {
+      "doi": "10.1186/s13054-019-2348-2",
+      "cited_by_count": 57,
+      "fwci": 4.2096,
+      "citation_percentile": 0.944,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 4,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 2
+        },
+        {
+          "year": 2020,
+          "count": 5
+        },
+        {
+          "year": 2021,
+          "count": 10
+        },
+        {
+          "year": 2022,
+          "count": 6
+        },
+        {
+          "year": 2023,
+          "count": 7
+        },
+        {
+          "year": 2024,
+          "count": 8
+        },
+        {
+          "year": 2025,
+          "count": 10
+        },
+        {
+          "year": 2026,
+          "count": 9
+        }
+      ]
+    },
     "10.1097/md.0000000000005271": {
       "doi": "10.1097/md.0000000000005271",
       "cited_by_count": 48,
-      "fwci": 2.9022,
-      "citation_percentile": 0.9072,
+      "fwci": 2.8885,
+      "citation_percentile": 0.9066,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -6048,11 +6048,56 @@
         }
       ]
     },
+    "10.1093/jamiaopen/ooaf052": {
+      "doi": "10.1093/jamiaopen/ooaf052",
+      "cited_by_count": 9,
+      "fwci": 2.6281,
+      "citation_percentile": 0.9005,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 4,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 4
+        },
+        {
+          "year": 2026,
+          "count": 5
+        }
+      ]
+    },
     "10.1001/jama.2026.0313": {
       "doi": "10.1001/jama.2026.0313",
       "cited_by_count": 1,
-      "fwci": 2.1,
-      "citation_percentile": 0.8067,
+      "fwci": 1.9783,
+      "citation_percentile": 0.7982,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -6096,8 +6141,8 @@
     "10.1097/ccm.0b013e318259203d": {
       "doi": "10.1097/ccm.0b013e318259203d",
       "cited_by_count": 46,
-      "fwci": 5.5183,
-      "citation_percentile": 0.9607,
+      "fwci": 5.511,
+      "citation_percentile": 0.9605,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -6138,11 +6183,56 @@
         }
       ]
     },
+    "10.1016/j.eclinm.2023.101954": {
+      "doi": "10.1016/j.eclinm.2023.101954",
+      "cited_by_count": 25,
+      "fwci": 2.9501,
+      "citation_percentile": 0.9085,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 1
+        },
+        {
+          "year": 2024,
+          "count": 7
+        },
+        {
+          "year": 2025,
+          "count": 7
+        },
+        {
+          "year": 2026,
+          "count": 10
+        }
+      ]
+    },
     "10.1016/j.jcrc.2011.10.013": {
       "doi": "10.1016/j.jcrc.2011.10.013",
-      "cited_by_count": 46,
-      "fwci": 3.5989,
-      "citation_percentile": 0.93,
+      "cited_by_count": 45,
+      "fwci": 3.3545,
+      "citation_percentile": 0.9235,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -6183,56 +6273,11 @@
         }
       ]
     },
-    "10.1016/j.eclinm.2023.101954": {
-      "doi": "10.1016/j.eclinm.2023.101954",
-      "cited_by_count": 25,
-      "fwci": 3.033,
-      "citation_percentile": 0.9119,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 1
-        },
-        {
-          "year": 2024,
-          "count": 7
-        },
-        {
-          "year": 2025,
-          "count": 7
-        },
-        {
-          "year": 2026,
-          "count": 10
-        }
-      ]
-    },
     "10.1186/s13054-015-0986-6": {
       "doi": "10.1186/s13054-015-0986-6",
       "cited_by_count": 36,
-      "fwci": 4.061,
-      "citation_percentile": 0.9359,
+      "fwci": 4.0387,
+      "citation_percentile": 0.9355,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -6273,101 +6318,11 @@
         }
       ]
     },
-    "10.1016/s2213-2600(21)00318-0": {
-      "doi": "10.1016/s2213-2600(21)00318-0",
-      "cited_by_count": 30,
-      "fwci": 3.1729,
-      "citation_percentile": 0.9374,
-      "is_top_1_percent": false,
-      "is_top_10_percent": true,
-      "is_oa": true,
-      "oa_status": "bronze",
-      "countries_distinct_count": 7,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 2
-        },
-        {
-          "year": 2022,
-          "count": 8
-        },
-        {
-          "year": 2023,
-          "count": 10
-        },
-        {
-          "year": 2024,
-          "count": 7
-        },
-        {
-          "year": 2025,
-          "count": 1
-        },
-        {
-          "year": 2026,
-          "count": 2
-        }
-      ]
-    },
-    "10.1093/jamiaopen/ooaf052": {
-      "doi": "10.1093/jamiaopen/ooaf052",
-      "cited_by_count": 7,
-      "fwci": 2.138,
-      "citation_percentile": 0.8729,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 4,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 0
-        },
-        {
-          "year": 2025,
-          "count": 2
-        },
-        {
-          "year": 2026,
-          "count": 5
-        }
-      ]
-    },
     "10.1186/s13054-014-0580-3": {
       "doi": "10.1186/s13054-014-0580-3",
       "cited_by_count": 33,
-      "fwci": 3.4075,
-      "citation_percentile": 0.9217,
+      "fwci": 3.3919,
+      "citation_percentile": 0.921,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -6411,8 +6366,8 @@
     "10.1093/ije/dyz208": {
       "doi": "10.1093/ije/dyz208",
       "cited_by_count": 33,
-      "fwci": 1.6185,
-      "citation_percentile": 0.7895,
+      "fwci": 1.6085,
+      "citation_percentile": 0.7882,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -6455,9 +6410,9 @@
     },
     "10.1016/j.cmi.2020.08.015": {
       "doi": "10.1016/j.cmi.2020.08.015",
-      "cited_by_count": 32,
-      "fwci": 0.4807,
-      "citation_percentile": 0.4483,
+      "cited_by_count": 33,
+      "fwci": 0.4774,
+      "citation_percentile": 0.4454,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -6486,7 +6441,7 @@
         },
         {
           "year": 2024,
-          "count": 6
+          "count": 7
         },
         {
           "year": 2025,
@@ -6498,11 +6453,56 @@
         }
       ]
     },
+    "10.1016/s2213-2600(21)00318-0": {
+      "doi": "10.1016/s2213-2600(21)00318-0",
+      "cited_by_count": 30,
+      "fwci": 3.1438,
+      "citation_percentile": 0.9366,
+      "is_top_1_percent": false,
+      "is_top_10_percent": true,
+      "is_oa": true,
+      "oa_status": "bronze",
+      "countries_distinct_count": 7,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 2
+        },
+        {
+          "year": 2022,
+          "count": 8
+        },
+        {
+          "year": 2023,
+          "count": 10
+        },
+        {
+          "year": 2024,
+          "count": 7
+        },
+        {
+          "year": 2025,
+          "count": 1
+        },
+        {
+          "year": 2026,
+          "count": 2
+        }
+      ]
+    },
     "10.1186/s12889-023-16196-4": {
       "doi": "10.1186/s12889-023-16196-4",
       "cited_by_count": 18,
-      "fwci": 2.7799,
-      "citation_percentile": 0.908,
+      "fwci": 2.7302,
+      "citation_percentile": 0.9058,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -6546,8 +6546,8 @@
     "10.1590/s0100-879x2011007500132": {
       "doi": "10.1590/s0100-879x2011007500132",
       "cited_by_count": 34,
-      "fwci": 1.8968,
-      "citation_percentile": 0.8373,
+      "fwci": 1.8963,
+      "citation_percentile": 0.8371,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -6591,8 +6591,8 @@
     "10.1016/j.jcrc.2013.10.013": {
       "doi": "10.1016/j.jcrc.2013.10.013",
       "cited_by_count": 31,
-      "fwci": 1.5401,
-      "citation_percentile": 0.8388,
+      "fwci": 1.5391,
+      "citation_percentile": 0.8387,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -6681,8 +6681,8 @@
     "10.1016/j.cmi.2022.01.032": {
       "doi": "10.1016/j.cmi.2022.01.032",
       "cited_by_count": 22,
-      "fwci": 2.2783,
-      "citation_percentile": 0.8981,
+      "fwci": 2.2599,
+      "citation_percentile": 0.897,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -6726,8 +6726,8 @@
     "10.1016/j.ijheh.2024.114473": {
       "doi": "10.1016/j.ijheh.2024.114473",
       "cited_by_count": 13,
-      "fwci": 0.3949,
-      "citation_percentile": 0.3611,
+      "fwci": 0.3855,
+      "citation_percentile": 0.355,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -6771,8 +6771,8 @@
     "10.1289/ehp5445": {
       "doi": "10.1289/ehp5445",
       "cited_by_count": 26,
-      "fwci": 2.8017,
-      "citation_percentile": 0.9073,
+      "fwci": 2.7546,
+      "citation_percentile": 0.9057,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -6816,8 +6816,8 @@
     "10.1097/ccm.0000000000003438": {
       "doi": "10.1097/ccm.0000000000003438",
       "cited_by_count": 25,
-      "fwci": 1.5632,
-      "citation_percentile": 0.814,
+      "fwci": 1.5445,
+      "citation_percentile": 0.8119,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -6861,8 +6861,8 @@
     "10.1016/j.jcrc.2019.02.002": {
       "doi": "10.1016/j.jcrc.2019.02.002",
       "cited_by_count": 25,
-      "fwci": 3.1486,
-      "citation_percentile": 0.9104,
+      "fwci": 3.1293,
+      "citation_percentile": 0.91,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -6906,8 +6906,8 @@
     "10.1007/s00134-019-05797-6": {
       "doi": "10.1007/s00134-019-05797-6",
       "cited_by_count": 22,
-      "fwci": 2.3946,
-      "citation_percentile": 0.876,
+      "fwci": 2.3793,
+      "citation_percentile": 0.875,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -6951,8 +6951,8 @@
     "10.1016/j.envint.2020.105734": {
       "doi": "10.1016/j.envint.2020.105734",
       "cited_by_count": 22,
-      "fwci": 0.7226,
-      "citation_percentile": 0.5707,
+      "fwci": 0.7181,
+      "citation_percentile": 0.5692,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -6996,8 +6996,8 @@
     "10.5935/0103-507x.20160014": {
       "doi": "10.5935/0103-507x.20160014",
       "cited_by_count": 21,
-      "fwci": 2.0322,
-      "citation_percentile": 0.875,
+      "fwci": 2.0254,
+      "citation_percentile": 0.8747,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7041,8 +7041,8 @@
     "10.1038/s41467-025-67577-9": {
       "doi": "10.1038/s41467-025-67577-9",
       "cited_by_count": 4,
-      "fwci": 1.798,
-      "citation_percentile": 0.816,
+      "fwci": 1.7298,
+      "citation_percentile": 0.8093,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7086,8 +7086,8 @@
     "10.1590/s1806-37132011000100006": {
       "doi": "10.1590/s1806-37132011000100006",
       "cited_by_count": 22,
-      "fwci": 1.4762,
-      "citation_percentile": 0.8019,
+      "fwci": 1.4764,
+      "citation_percentile": 0.802,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7131,8 +7131,8 @@
     "10.1186/cc13024": {
       "doi": "10.1186/cc13024",
       "cited_by_count": 22,
-      "fwci": 1.155,
-      "citation_percentile": 0.7973,
+      "fwci": 1.1508,
+      "citation_percentile": 0.7966,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7176,8 +7176,8 @@
     "10.1016/j.envint.2022.107290": {
       "doi": "10.1016/j.envint.2022.107290",
       "cited_by_count": 16,
-      "fwci": 0.9538,
-      "citation_percentile": 0.6411,
+      "fwci": 0.9415,
+      "citation_percentile": 0.6374,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7221,8 +7221,8 @@
     "10.1590/s1807-59322007000300021": {
       "doi": "10.1590/s1807-59322007000300021",
       "cited_by_count": 22,
-      "fwci": 1.6504,
-      "citation_percentile": 0.8368,
+      "fwci": 1.6495,
+      "citation_percentile": 0.8367,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7266,8 +7266,8 @@
     "10.1590/s1806-37562017000000384": {
       "doi": "10.1590/s1806-37562017000000384",
       "cited_by_count": 19,
-      "fwci": 1.3216,
-      "citation_percentile": 0.7718,
+      "fwci": 1.3139,
+      "citation_percentile": 0.7707,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7311,8 +7311,8 @@
     "10.1097/mcc.0000000000000525": {
       "doi": "10.1097/mcc.0000000000000525",
       "cited_by_count": 19,
-      "fwci": 0.2858,
-      "citation_percentile": 0.2617,
+      "fwci": 0.2854,
+      "citation_percentile": 0.2601,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -7356,8 +7356,8 @@
     "10.5935/0103-507x.20140032": {
       "doi": "10.5935/0103-507x.20140032",
       "cited_by_count": 18,
-      "fwci": 0.8519,
-      "citation_percentile": 0.7437,
+      "fwci": 0.8501,
+      "citation_percentile": 0.7434,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7401,8 +7401,8 @@
     "10.1371/journal.pone.0187585": {
       "doi": "10.1371/journal.pone.0187585",
       "cited_by_count": 16,
-      "fwci": 1.0764,
-      "citation_percentile": 0.7304,
+      "fwci": 1.0708,
+      "citation_percentile": 0.7291,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7446,8 +7446,8 @@
     "10.1016/j.jcrc.2015.07.023": {
       "doi": "10.1016/j.jcrc.2015.07.023",
       "cited_by_count": 15,
-      "fwci": 0.1856,
-      "citation_percentile": 0.2134,
+      "fwci": 0.1849,
+      "citation_percentile": 0.21,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -7491,8 +7491,8 @@
     "10.1097/mcp.0000000000000468": {
       "doi": "10.1097/mcp.0000000000000468",
       "cited_by_count": 15,
-      "fwci": 0.2496,
-      "citation_percentile": 0.227,
+      "fwci": 0.2495,
+      "citation_percentile": 0.2273,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -7623,56 +7623,11 @@
         }
       ]
     },
-    "10.1513/annalsats.201910-781oc": {
-      "doi": "10.1513/annalsats.201910-781oc",
-      "cited_by_count": 12,
-      "fwci": 1.0023,
-      "citation_percentile": 0.7449,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "green",
-      "countries_distinct_count": 2,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 1
-        },
-        {
-          "year": 2022,
-          "count": 1
-        },
-        {
-          "year": 2023,
-          "count": 5
-        },
-        {
-          "year": 2024,
-          "count": 2
-        },
-        {
-          "year": 2025,
-          "count": 0
-        },
-        {
-          "year": 2026,
-          "count": 3
-        }
-      ]
-    },
     "10.1097/ccm.0000000000006853": {
       "doi": "10.1097/ccm.0000000000006853",
       "cited_by_count": 2,
-      "fwci": 0.7793,
-      "citation_percentile": 0.6459,
+      "fwci": 0.7521,
+      "citation_percentile": 0.6402,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -7716,8 +7671,8 @@
     "10.1111/j.1365-2559.2007.02845.x": {
       "doi": "10.1111/j.1365-2559.2007.02845.x",
       "cited_by_count": 12,
-      "fwci": 0.7089,
-      "citation_percentile": 0.744,
+      "fwci": 0.7055,
+      "citation_percentile": 0.7433,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -7758,11 +7713,56 @@
         }
       ]
     },
+    "10.1513/annalsats.201910-781oc": {
+      "doi": "10.1513/annalsats.201910-781oc",
+      "cited_by_count": 12,
+      "fwci": 0.9917,
+      "citation_percentile": 0.742,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "green",
+      "countries_distinct_count": 2,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 1
+        },
+        {
+          "year": 2022,
+          "count": 1
+        },
+        {
+          "year": 2023,
+          "count": 5
+        },
+        {
+          "year": 2024,
+          "count": 2
+        },
+        {
+          "year": 2025,
+          "count": 0
+        },
+        {
+          "year": 2026,
+          "count": 3
+        }
+      ]
+    },
     "10.1136/bmjopen-2020-042302": {
       "doi": "10.1136/bmjopen-2020-042302",
       "cited_by_count": 11,
-      "fwci": 1.1581,
-      "citation_percentile": 0.7472,
+      "fwci": 1.1557,
+      "citation_percentile": 0.7469,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7803,11 +7803,56 @@
         }
       ]
     },
+    "10.1590/s1806-37562015000000244": {
+      "doi": "10.1590/s1806-37562015000000244",
+      "cited_by_count": 9,
+      "fwci": 0.1836,
+      "citation_percentile": 0.5363,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "diamond",
+      "countries_distinct_count": 1,
+      "counts_by_year": [
+        {
+          "year": 2018,
+          "count": 1
+        },
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 1
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 3
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 4
+        }
+      ]
+    },
     "10.1016/j.jcrc.2022.154077": {
       "doi": "10.1016/j.jcrc.2022.154077",
       "cited_by_count": 9,
-      "fwci": 0.8439,
-      "citation_percentile": 0.6944,
+      "fwci": 0.8429,
+      "citation_percentile": 0.6943,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7851,8 +7896,8 @@
     "10.1016/j.envint.2024.108530": {
       "doi": "10.1016/j.envint.2024.108530",
       "cited_by_count": 5,
-      "fwci": 0.5304,
-      "citation_percentile": 0.4841,
+      "fwci": 0.5193,
+      "citation_percentile": 0.4792,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -7893,21 +7938,17 @@
         }
       ]
     },
-    "10.1590/s1806-37562015000000244": {
-      "doi": "10.1590/s1806-37562015000000244",
+    "10.5935/0103-507x.20220003-pt": {
+      "doi": "10.5935/0103-507x.20220003-pt",
       "cited_by_count": 8,
-      "fwci": 0.1847,
-      "citation_percentile": 0.5375,
+      "fwci": 1.0906,
+      "citation_percentile": 0.721,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
       "oa_status": "diamond",
-      "countries_distinct_count": 1,
+      "countries_distinct_count": 3,
       "counts_by_year": [
-        {
-          "year": 2018,
-          "count": 1
-        },
         {
           "year": 2019,
           "count": 0
@@ -7918,23 +7959,27 @@
         },
         {
           "year": 2021,
-          "count": 1
+          "count": 0
         },
         {
           "year": 2022,
-          "count": 0
+          "count": 1
         },
         {
           "year": 2023,
-          "count": 3
+          "count": 1
         },
         {
           "year": 2024,
-          "count": 0
+          "count": 2
         },
         {
           "year": 2025,
           "count": 3
+        },
+        {
+          "year": 2026,
+          "count": 1
         }
       ]
     },
@@ -7986,8 +8031,8 @@
     "10.1097/aln.0000000000004161": {
       "doi": "10.1097/aln.0000000000004161",
       "cited_by_count": 7,
-      "fwci": 0.6634,
-      "citation_percentile": 0.6227,
+      "fwci": 0.6542,
+      "citation_percentile": 0.6178,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -8025,51 +8070,6 @@
         {
           "year": 2026,
           "count": 2
-        }
-      ]
-    },
-    "10.5935/0103-507x.20220003-pt": {
-      "doi": "10.5935/0103-507x.20220003-pt",
-      "cited_by_count": 7,
-      "fwci": 0.9504,
-      "citation_percentile": 0.6898,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "diamond",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 1
-        },
-        {
-          "year": 2023,
-          "count": 1
-        },
-        {
-          "year": 2024,
-          "count": 1
-        },
-        {
-          "year": 2025,
-          "count": 3
-        },
-        {
-          "year": 2026,
-          "count": 1
         }
       ]
     },
@@ -8163,11 +8163,56 @@
         }
       ]
     },
+    "10.1016/s2214-109x(22)00366-7": {
+      "doi": "10.1016/s2214-109x(22)00366-7",
+      "cited_by_count": 5,
+      "fwci": 0.4305,
+      "citation_percentile": 0.5373,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 2,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 3
+        },
+        {
+          "year": 2025,
+          "count": 1
+        },
+        {
+          "year": 2026,
+          "count": 1
+        }
+      ]
+    },
     "10.5935/0103-507x.20210029": {
       "doi": "10.5935/0103-507x.20210029",
       "cited_by_count": 5,
-      "fwci": 0.7707,
-      "citation_percentile": 0.6217,
+      "fwci": 0.7682,
+      "citation_percentile": 0.62,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -8211,8 +8256,8 @@
     "10.1007/s00134-016-4469-2": {
       "doi": "10.1007/s00134-016-4469-2",
       "cited_by_count": 3,
-      "fwci": 0.3685,
-      "citation_percentile": 0.6329,
+      "fwci": 0.3672,
+      "citation_percentile": 0.6321,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -8253,101 +8298,11 @@
         }
       ]
     },
-    "10.3390/antibiotics10070798": {
-      "doi": "10.3390/antibiotics10070798",
-      "cited_by_count": 4,
-      "fwci": 0.2909,
-      "citation_percentile": 0.4574,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 2,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 1
-        },
-        {
-          "year": 2022,
-          "count": 1
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 0
-        },
-        {
-          "year": 2025,
-          "count": 1
-        },
-        {
-          "year": 2026,
-          "count": 1
-        }
-      ]
-    },
-    "10.1016/s2214-109x(22)00366-7": {
-      "doi": "10.1016/s2214-109x(22)00366-7",
-      "cited_by_count": 4,
-      "fwci": 0.326,
-      "citation_percentile": 0.4807,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 2,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 3
-        },
-        {
-          "year": 2025,
-          "count": 0
-        },
-        {
-          "year": 2026,
-          "count": 1
-        }
-      ]
-    },
     "10.1183/20734735.009217": {
       "doi": "10.1183/20734735.009217",
       "cited_by_count": 3,
-      "fwci": 0.3494,
-      "citation_percentile": 0.6074,
+      "fwci": 0.3469,
+      "citation_percentile": 0.604,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -8388,11 +8343,56 @@
         }
       ]
     },
+    "10.3390/antibiotics10070798": {
+      "doi": "10.3390/antibiotics10070798",
+      "cited_by_count": 4,
+      "fwci": 0.2897,
+      "citation_percentile": 0.4564,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 2,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 1
+        },
+        {
+          "year": 2022,
+          "count": 1
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 1
+        },
+        {
+          "year": 2026,
+          "count": 1
+        }
+      ]
+    },
     "10.1001/jamanetworkopen.2020.2968": {
       "doi": "10.1001/jamanetworkopen.2020.2968",
       "cited_by_count": 2,
-      "fwci": 0.251,
-      "citation_percentile": 0.4808,
+      "fwci": 0.2488,
+      "citation_percentile": 0.4785,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -8576,9 +8576,9 @@
     },
     "10.1016/j.envint.2020.106236": {
       "doi": "10.1016/j.envint.2020.106236",
-      "cited_by_count": 294,
-      "fwci": 1.8914,
-      "citation_percentile": 0.8152,
+      "cited_by_count": 298,
+      "fwci": 1.9007,
+      "citation_percentile": 0.8216,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -8595,7 +8595,7 @@
         },
         {
           "year": 2021,
-          "count": 20
+          "count": 21
         },
         {
           "year": 2022,
@@ -8611,7 +8611,7 @@
         },
         {
           "year": 2025,
-          "count": 88
+          "count": 91
         },
         {
           "year": 2026,
@@ -8621,9 +8621,9 @@
     },
     "10.1016/j.envres.2020.109812": {
       "doi": "10.1016/j.envres.2020.109812",
-      "cited_by_count": 174,
-      "fwci": 13.0649,
-      "citation_percentile": 0.989,
+      "cited_by_count": 176,
+      "fwci": 12.9253,
+      "citation_percentile": 0.9889,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -8652,11 +8652,11 @@
         },
         {
           "year": 2024,
-          "count": 26
+          "count": 27
         },
         {
           "year": 2025,
-          "count": 55
+          "count": 56
         },
         {
           "year": 2026,
@@ -8666,9 +8666,9 @@
     },
     "10.5935/0103-507x.20170062": {
       "doi": "10.5935/0103-507x.20170062",
-      "cited_by_count": 146,
-      "fwci": 6.9691,
-      "citation_percentile": 0.98,
+      "cited_by_count": 147,
+      "fwci": 6.9168,
+      "citation_percentile": 0.9799,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -8705,15 +8705,15 @@
         },
         {
           "year": 2026,
-          "count": 10
+          "count": 11
         }
       ]
     },
     "10.1186/s13054-015-0868-y": {
       "doi": "10.1186/s13054-015-0868-y",
-      "cited_by_count": 126,
-      "fwci": 2.5404,
-      "citation_percentile": 0.9085,
+      "cited_by_count": 127,
+      "fwci": 2.5373,
+      "citation_percentile": 0.9087,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -8742,7 +8742,7 @@
         },
         {
           "year": 2024,
-          "count": 8
+          "count": 9
         },
         {
           "year": 2025,
@@ -8757,8 +8757,8 @@
     "10.1186/s13054-025-05717-9": {
       "doi": "10.1186/s13054-025-05717-9",
       "cited_by_count": 24,
-      "fwci": 2.5281,
-      "citation_percentile": 0.9052,
+      "fwci": 2.4399,
+      "citation_percentile": 0.9002,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -8801,9 +8801,9 @@
     },
     "10.1016/j.chest.2025.12.033": {
       "doi": "10.1016/j.chest.2025.12.033",
-      "cited_by_count": 7,
-      "fwci": 14.7003,
-      "citation_percentile": 0.9923,
+      "cited_by_count": 8,
+      "fwci": 13.8481,
+      "citation_percentile": 0.9915,
       "is_top_1_percent": true,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -8836,7 +8836,7 @@
         },
         {
           "year": 2025,
-          "count": 0
+          "count": 1
         },
         {
           "year": 2026,
@@ -8847,8 +8847,8 @@
     "10.1016/s0140-6736(26)00648-3": {
       "doi": "10.1016/s0140-6736(26)00648-3",
       "cited_by_count": 4,
-      "fwci": 8.4002,
-      "citation_percentile": 0.9739,
+      "fwci": 7.9132,
+      "citation_percentile": 0.9717,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -8892,8 +8892,8 @@
     "10.1186/s13613-014-0020-1": {
       "doi": "10.1186/s13613-014-0020-1",
       "cited_by_count": 87,
-      "fwci": 3.8596,
-      "citation_percentile": 0.9333,
+      "fwci": 3.8159,
+      "citation_percentile": 0.9326,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -8936,9 +8936,9 @@
     },
     "10.1007/s00134-017-4852-7": {
       "doi": "10.1007/s00134-017-4852-7",
-      "cited_by_count": 79,
-      "fwci": 5.5891,
-      "citation_percentile": 0.9706,
+      "cited_by_count": 80,
+      "fwci": 5.529,
+      "citation_percentile": 0.9702,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -8975,7 +8975,7 @@
         },
         {
           "year": 2026,
-          "count": 5
+          "count": 6
         }
       ]
     },
@@ -9027,8 +9027,8 @@
     "10.1016/j.lana.2026.101570": {
       "doi": "10.1016/j.lana.2026.101570",
       "cited_by_count": 2,
-      "fwci": 3.7389,
-      "citation_percentile": 0.8856,
+      "fwci": 3.532,
+      "citation_percentile": 0.8786,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -9072,8 +9072,8 @@
     "10.1016/j.jcrc.2013.07.047": {
       "doi": "10.1016/j.jcrc.2013.07.047",
       "cited_by_count": 67,
-      "fwci": 1.4722,
-      "citation_percentile": 0.8098,
+      "fwci": 1.4834,
+      "citation_percentile": 0.812,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -9116,9 +9116,9 @@
     },
     "10.1186/cc13993": {
       "doi": "10.1186/cc13993",
-      "cited_by_count": 61,
-      "fwci": 3.6117,
-      "citation_percentile": 0.9231,
+      "cited_by_count": 62,
+      "fwci": 3.5832,
+      "citation_percentile": 0.9219,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -9151,7 +9151,7 @@
         },
         {
           "year": 2025,
-          "count": 10
+          "count": 11
         },
         {
           "year": 2026,
@@ -9207,8 +9207,8 @@
     "10.1186/s13613-025-01462-y": {
       "doi": "10.1186/s13613-025-01462-y",
       "cited_by_count": 11,
-      "fwci": 4.2861,
-      "citation_percentile": 0.9489,
+      "fwci": 4.1363,
+      "citation_percentile": 0.9462,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -9252,8 +9252,8 @@
     "10.1016/j.envres.2025.122683": {
       "doi": "10.1016/j.envres.2025.122683",
       "cited_by_count": 11,
-      "fwci": 3.1343,
-      "citation_percentile": 0.9238,
+      "fwci": 3.0275,
+      "citation_percentile": 0.9195,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -9296,9 +9296,9 @@
     },
     "10.1097/ccm.0000000000001948": {
       "doi": "10.1097/ccm.0000000000001948",
-      "cited_by_count": 54,
-      "fwci": 6.4293,
-      "citation_percentile": 0.9747,
+      "cited_by_count": 55,
+      "fwci": 6.3782,
+      "citation_percentile": 0.9742,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": false,
@@ -9335,15 +9335,15 @@
         },
         {
           "year": 2026,
-          "count": 2
+          "count": 3
         }
       ]
     },
     "10.1371/journal.pone.0175171": {
       "doi": "10.1371/journal.pone.0175171",
       "cited_by_count": 49,
-      "fwci": 4.3444,
-      "citation_percentile": 0.9536,
+      "fwci": 4.3375,
+      "citation_percentile": 0.9535,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -9387,8 +9387,53 @@
     "10.1097/mcc.0000000000001415": {
       "doi": "10.1097/mcc.0000000000001415",
       "cited_by_count": 1,
-      "fwci": 0.6714,
-      "citation_percentile": 0.5983,
+      "fwci": 0.6365,
+      "citation_percentile": 0.5874,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "hybrid",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 0
+        },
+        {
+          "year": 2026,
+          "count": 1
+        }
+      ]
+    },
+    "10.1093/ije/dyag205": {
+      "doi": "10.1093/ije/dyag205",
+      "cited_by_count": 1,
+      "fwci": 2.1593,
+      "citation_percentile": 0.7921,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -9432,8 +9477,8 @@
     "10.62675/2965-2774.20260013": {
       "doi": "10.62675/2965-2774.20260013",
       "cited_by_count": 1,
-      "fwci": 2.9554,
-      "citation_percentile": 0.8282,
+      "fwci": 2.7803,
+      "citation_percentile": 0.8212,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -9476,9 +9521,9 @@
     },
     "10.1186/cc13725": {
       "doi": "10.1186/cc13725",
-      "cited_by_count": 44,
-      "fwci": 4.4679,
-      "citation_percentile": 0.9482,
+      "cited_by_count": 45,
+      "fwci": 4.4519,
+      "citation_percentile": 0.9481,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -9491,7 +9536,7 @@
         },
         {
           "year": 2020,
-          "count": 6
+          "count": 7
         },
         {
           "year": 2021,
@@ -9519,56 +9564,11 @@
         }
       ]
     },
-    "10.5935/0103-507x.20130036": {
-      "doi": "10.5935/0103-507x.20130036",
-      "cited_by_count": 44,
-      "fwci": 0.8389,
-      "citation_percentile": 0.7189,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "diamond",
-      "countries_distinct_count": 1,
-      "counts_by_year": [
-        {
-          "year": 2019,
-          "count": 3
-        },
-        {
-          "year": 2020,
-          "count": 1
-        },
-        {
-          "year": 2021,
-          "count": 12
-        },
-        {
-          "year": 2022,
-          "count": 10
-        },
-        {
-          "year": 2023,
-          "count": 2
-        },
-        {
-          "year": 2024,
-          "count": 2
-        },
-        {
-          "year": 2025,
-          "count": 1
-        },
-        {
-          "year": 2026,
-          "count": 5
-        }
-      ]
-    },
     "10.1186/s13054-024-05180-y": {
       "doi": "10.1186/s13054-024-05180-y",
       "cited_by_count": 19,
-      "fwci": 3.8455,
-      "citation_percentile": 0.9494,
+      "fwci": 3.7589,
+      "citation_percentile": 0.9472,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -9612,8 +9612,8 @@
     "10.1186/s13012-024-01413-4": {
       "doi": "10.1186/s13012-024-01413-4",
       "cited_by_count": 8,
-      "fwci": 3.596,
-      "citation_percentile": 0.9304,
+      "fwci": 3.4595,
+      "citation_percentile": 0.927,
       "is_top_1_percent": false,
       "is_top_10_percent": true,
       "is_oa": true,
@@ -9654,11 +9654,56 @@
         }
       ]
     },
+    "10.5935/0103-507x.20130036": {
+      "doi": "10.5935/0103-507x.20130036",
+      "cited_by_count": 44,
+      "fwci": 0.8393,
+      "citation_percentile": 0.7191,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "diamond",
+      "countries_distinct_count": 1,
+      "counts_by_year": [
+        {
+          "year": 2019,
+          "count": 3
+        },
+        {
+          "year": 2020,
+          "count": 1
+        },
+        {
+          "year": 2021,
+          "count": 12
+        },
+        {
+          "year": 2022,
+          "count": 10
+        },
+        {
+          "year": 2023,
+          "count": 2
+        },
+        {
+          "year": 2024,
+          "count": 2
+        },
+        {
+          "year": 2025,
+          "count": 1
+        },
+        {
+          "year": 2026,
+          "count": 5
+        }
+      ]
+    },
     "10.3390/antibiotics14020127": {
       "doi": "10.3390/antibiotics14020127",
       "cited_by_count": 6,
-      "fwci": 2.3497,
-      "citation_percentile": 0.874,
+      "fwci": 2.2562,
+      "citation_percentile": 0.8679,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -9792,8 +9837,8 @@
     "10.1016/j.puhe.2024.10.016": {
       "doi": "10.1016/j.puhe.2024.10.016",
       "cited_by_count": 4,
-      "fwci": 0.9153,
-      "citation_percentile": 0.6842,
+      "fwci": 0.8969,
+      "citation_percentile": 0.6796,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -9837,8 +9882,8 @@
     "10.6061/clinics/2013(04)11": {
       "doi": "10.6061/clinics/2013(04)11",
       "cited_by_count": 4,
-      "fwci": 0.1676,
-      "citation_percentile": 0.482,
+      "fwci": 0.1675,
+      "citation_percentile": 0.4815,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -9927,8 +9972,8 @@
     "10.1172/jci173329": {
       "doi": "10.1172/jci173329",
       "cited_by_count": 3,
-      "fwci": 0.4666,
-      "citation_percentile": 0.5307,
+      "fwci": 0.455,
+      "citation_percentile": 0.5243,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -9969,56 +10014,11 @@
         }
       ]
     },
-    "10.1289/ehp15377": {
-      "doi": "10.1289/ehp15377",
-      "cited_by_count": 2,
-      "fwci": 0.3828,
-      "citation_percentile": 0.4994,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "gold",
-      "countries_distinct_count": 3,
-      "counts_by_year": [
-        {
-          "year": 2018,
-          "count": 0
-        },
-        {
-          "year": 2019,
-          "count": 0
-        },
-        {
-          "year": 2020,
-          "count": 0
-        },
-        {
-          "year": 2021,
-          "count": 0
-        },
-        {
-          "year": 2022,
-          "count": 0
-        },
-        {
-          "year": 2023,
-          "count": 0
-        },
-        {
-          "year": 2024,
-          "count": 0
-        },
-        {
-          "year": 2025,
-          "count": 2
-        }
-      ]
-    },
     "10.1136/oemed-2017-104691": {
       "doi": "10.1136/oemed-2017-104691",
       "cited_by_count": 3,
-      "fwci": 0.5862,
-      "citation_percentile": 0.6645,
+      "fwci": 0.5797,
+      "citation_percentile": 0.6602,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": false,
@@ -10059,11 +10059,56 @@
         }
       ]
     },
+    "10.1289/ehp15377": {
+      "doi": "10.1289/ehp15377",
+      "cited_by_count": 2,
+      "fwci": 0.3742,
+      "citation_percentile": 0.4963,
+      "is_top_1_percent": false,
+      "is_top_10_percent": false,
+      "is_oa": true,
+      "oa_status": "gold",
+      "countries_distinct_count": 3,
+      "counts_by_year": [
+        {
+          "year": 2018,
+          "count": 0
+        },
+        {
+          "year": 2019,
+          "count": 0
+        },
+        {
+          "year": 2020,
+          "count": 0
+        },
+        {
+          "year": 2021,
+          "count": 0
+        },
+        {
+          "year": 2022,
+          "count": 0
+        },
+        {
+          "year": 2023,
+          "count": 0
+        },
+        {
+          "year": 2024,
+          "count": 0
+        },
+        {
+          "year": 2025,
+          "count": 2
+        }
+      ]
+    },
     "10.1186/s13054-015-1020-8": {
       "doi": "10.1186/s13054-015-1020-8",
       "cited_by_count": 1,
-      "fwci": 0.0358,
-      "citation_percentile": 0.2036,
+      "fwci": 0.0356,
+      "citation_percentile": 0.2013,
       "is_top_1_percent": false,
       "is_top_10_percent": false,
       "is_oa": true,
@@ -10207,18 +10252,6 @@
       "is_oa": true,
       "oa_status": "hybrid",
       "countries_distinct_count": 17,
-      "counts_by_year": []
-    },
-    "10.1093/ije/dyag205": {
-      "doi": "10.1093/ije/dyag205",
-      "cited_by_count": 0,
-      "fwci": 0,
-      "citation_percentile": 0,
-      "is_top_1_percent": false,
-      "is_top_10_percent": false,
-      "is_oa": true,
-      "oa_status": "hybrid",
-      "countries_distinct_count": 3,
       "counts_by_year": []
     },
     "10.1183/13993003.01474-2026": {

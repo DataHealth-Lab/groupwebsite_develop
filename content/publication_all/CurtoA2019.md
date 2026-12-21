@@ -17,7 +17,7 @@ date: "2019-07-01"
 pub_keys: [critical care, air pollution, environment]
 show_metrics: true
 oa_status: "green"
-fwci: 3.24
+fwci: 3.23
 citations: 61
 countries: 4
 is_top_10_percent: true

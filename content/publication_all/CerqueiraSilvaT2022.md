@@ -14,8 +14,8 @@ date: "2022-06-01"
 pub_keys: [covid]
 show_metrics: true
 oa_status: "bronze"
-fwci: 14.54
-citations: 140
+fwci: 14.53
+citations: 141
 countries: 4
 is_top_10_percent: true
 is_top_1_percent: true
