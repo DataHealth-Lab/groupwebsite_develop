@@ -11,7 +11,7 @@ pub_keys: [pneumonia]
 show_metrics: true
 oa_status: "bronze"
 fwci: 5.32
-citations: 681
+citations: 682
 countries: 2
 is_top_10_percent: true
 is_top_1_percent: false

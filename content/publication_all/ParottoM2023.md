@@ -15,7 +15,7 @@ pub_keys: [covid]
 show_metrics: true
 oa_status: "bronze"
 fwci: 11.71
-citations: 341
+citations: 344
 countries: 6
 is_top_10_percent: true
 is_top_1_percent: true

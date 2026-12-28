@@ -13,7 +13,7 @@ date: "2026-06-01"
 pub_keys: [critical care, pneumonia]
 show_metrics: true
 oa_status: "green"
-fwci: 4.27
+fwci: 4.12
 citations: 6
 countries: 4
 is_top_10_percent: true

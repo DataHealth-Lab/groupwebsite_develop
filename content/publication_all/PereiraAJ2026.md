@@ -13,7 +13,7 @@ date: "2026-09-01"
 pub_keys: [critical care, telemedicine]
 show_metrics: true
 oa_status: "hybrid"
-fwci: 5.56
+fwci: 5.35
 citations: 2
 countries: 4
 is_top_10_percent: true

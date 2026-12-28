@@ -12,7 +12,7 @@ date: "2025-02-01"
 pub_keys: [temperature, dengue]
 show_metrics: true
 oa_status: "gold"
-fwci: 2.08
+fwci: 2.06
 citations: 16
 countries: 2
 is_top_10_percent: false

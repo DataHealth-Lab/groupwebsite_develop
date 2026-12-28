@@ -14,8 +14,8 @@ date: "2025-10-01"
 pub_keys: [critical care, dengue]
 show_metrics: true
 oa_status: "gold"
-fwci: 6.99
-citations: 15
+fwci: 7.3
+citations: 16
 countries: 4
 is_top_10_percent: true
 is_top_1_percent: false
